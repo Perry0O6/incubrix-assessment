@@ -1,0 +1,85 @@
+{
+  "brand_name": "IncuBrix",
+  "target_regions": [
+    "United States",
+    "Canada",
+    "United Kingdom",
+    "Ireland",
+    "Australia",
+    "New Zealand",
+    "Singapore"
+  ],
+  "target_audience": [
+    "Podcasters",
+    "YouTubers",
+    "Expert-led creators",
+    "Editors",
+    "Small content teams"
+  ],
+  "content_pillars": [
+    "Creator Workflow Systems",
+    "Repurposing & Distribution",
+    "Audience Retention & Hooks",
+    "Production Quality & Rights",
+    "Growth & Sign-Up Conversion"
+  ],
+  "platforms": {
+    "LinkedIn": {
+      "allowed_formats": ["Carousel", "Graphic"],
+      "max_hashtags": 5,
+      "fit_reason": "Reaches expert-led creators, editors, and small content teams focused on repeatable workflows."
+    },
+    "YouTube Shorts": {
+      "allowed_formats": ["Short video"],
+      "max_hashtags": 5,
+      "max_duration_seconds": 60,
+      "fit_reason": "Native short-form video discovery for YouTubers, podcasters, and visual learners."
+    },
+    "Instagram": {
+      "allowed_formats": ["Short video", "Carousel", "Graphic"],
+      "max_hashtags": 8,
+      "max_duration_seconds": 60,
+      "fit_reason": "Strong visual format for carousels, graphics, and short clips among creators and editors."
+    },
+    "X": {
+      "allowed_formats": ["Graphic"],
+      "max_hashtags": 3,
+      "fit_reason": "Fast-moving creator and tech/media discussion for concise takeaways and threads/posts."
+    }
+  },
+  "brand_voice_rules": [
+    "Direct, practical, and helpful—written for working creators, editors, and small teams.",
+    "Never invent product features, metrics, testimonials, or customer names.",
+    "Clearly separate verified facts from ideas or unverified source statements."
+  ],
+  "cta_rules": {
+    "allowed_actions": [
+      "Explore the workflow",
+      "Read the breakdown",
+      "Test the checklist",
+      "Learn more"
+    ],
+    "require_utm_link": true
+  },
+  "utm_config": {
+    "base_url": "https://www.incubrix.com/",
+    "utm_source": "social_engine",
+    "utm_medium": "organic_social",
+    "utm_campaign": "option2_milestone1"
+  },
+  "paths": {
+    "assets_dir": "outputs/assets",
+    "calendar_csv": "outputs/calendar.csv",
+    "state_file": "state/engine_state.json",
+    "log_file": "logs/engine.log"
+  },
+  "deduplication": {
+    "skip_exact_duplicates": true,
+    "preserve_existing_on_refresh": true
+  },
+  "generation": {
+    "min_assets_per_input": 10,
+    "min_platforms_per_run": 3,
+    "default_scheduled_start_date": "2026-11-24"
+  }
+}

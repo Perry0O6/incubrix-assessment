@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+.venv-1/
+venv/
+
+# AI coding tool configuration
+.kilo/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+*.secret
+*.key
+credentials.json
+secrets.json
+
+# Corrupted state backups
+state/*.corrupt.json
+
+# Milestone ZIP backups
+incubrix_milestone*.zip
+
+# Temporary files
+*.tmp
+*.temp
