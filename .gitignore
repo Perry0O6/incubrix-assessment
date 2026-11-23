@@ -59,3 +59,9 @@ workbook_review.zip
 
 # AutoHotkey demo helper
 recording_demo.ahk
+
+# Local runtime state
+state/
+
+# Local system audit reports
+system_audit/
