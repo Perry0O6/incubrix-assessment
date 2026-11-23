@@ -1,0 +1,48 @@
+{
+  "video_id": "IB004",
+  "title": "AI Handles the Mechanics; You Handle the Editorial Judgment",
+  "version": "v2",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "duration_seconds": 55,
+  "max_duration_seconds": 55,
+  "status": "DRAFT",
+  "scenes": [
+    {
+      "time": "00:00-00:14",
+      "duration_sec": 14,
+      "headline": "What changes when you automate repetitive editing?",
+      "card_title": "Repetitive Mechanics vs. Human Judgment",
+      "card_sub": "Sorting, formatting & captions vs. accuracy & brand fit",
+      "voiceover": "What changes when you automate repetitive video editing? Mechanics get faster, not judgment.",
+      "transition": "Split screen"
+    },
+    {
+      "time": "00:14-00:28",
+      "duration_sec": 14,
+      "headline": "Repetitive tasks move into the workflow",
+      "card_title": "Sorting, Formatting & Captions",
+      "card_sub": "Assist routine mechanics without losing control",
+      "voiceover": "Routine sorting and formatting can be assisted, while your team owns clarity and accuracy.",
+      "transition": "Flow arrow"
+    },
+    {
+      "time": "00:28-00:42",
+      "duration_sec": 14,
+      "headline": "Creators still make the editorial calls",
+      "card_title": "Worth Publishing, Brand Fit & Audience Need",
+      "card_sub": "Human judgment decides what ships",
+      "voiceover": "You still decide what is worth publishing, what fits your brand, and what your audience needs.",
+      "transition": "Checklist"
+    },
+    {
+      "time": "00:42-00:55",
+      "duration_sec": 13,
+      "headline": "Verify every check before you publish",
+      "card_title": "Accuracy, Rights & Disclosures",
+      "card_sub": "Explore IncuBrix",
+      "voiceover": "Always check claims, rights, and labels before publishing. Explore IncuBrix for your workflow.",
+      "transition": "End card"
+    }
+  ]
+}

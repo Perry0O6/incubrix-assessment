@@ -1,0 +1,4 @@
+Time,Scene,Headline,Visual Points,Voiceover,CTA
+00:00-00:10,Scene 1,Prevent partial write corruption,Stage outputs before replacing; Protect existing files & state; Avoid silent error swallowing,What happens when a file write or export fails halfway through a run?,
+00:10-00:22,Scene 2,Roll back cleanly and report clearly,Restore prior state & CSV; Remove incomplete new files; Report any incomplete rollback,Safe rollback restores prior state and removes incomplete files without hiding errors.,
+00:22-00:32,Scene 3,Reliable runs build confidence,Consistent filesystem state; Clear error logs; Follow for workflow breakdowns,Follow for workflow breakdowns focused on practical reliability.,Follow for workflow breakdowns

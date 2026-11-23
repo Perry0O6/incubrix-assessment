@@ -1,0 +1,8 @@
+# IB007 Voiceover Script
+Recommended delivery style: Structured, educational walkthrough voice
+Total duration: 50s (max 50s)
+
+[00:00-00:13] Scene 1: Here is a practical workflow from source video to publish-ready content in clear steps.
+[00:13-00:26] Scene 2: Select your source video, identify key moments, and define how they fit LinkedIn.
+[00:26-00:39] Scene 3: Adapt the hook and format for the channel, then review claims and rights before publishing.
+[00:39-00:50] Scene 4: Once verified, publish with a clear call to action. Try the workflow on your next piece.

@@ -1,0 +1,6 @@
+# IB026 Voiceover Script
+Duration: 32s
+
+[00:00-00:10] Scene 1: How do you keep vertical Shorts readable when most viewers watch on small phone screens?
+[00:10-00:22] Scene 2: Leave clean safe margins so key text and captions stay legible without crowding the frame.
+[00:22-00:32] Scene 3: Bookmark this layout tip for your next vertical Short export.

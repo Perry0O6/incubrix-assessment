@@ -1,0 +1,2 @@
+2026-11-22 12:17:29,354 | INFO | Starting IncuBrix engine run (mode=normal, input=inputs\sample_long_input.md)
+2026-11-22 12:17:29,391 | INFO | Run complete: produced=10, draft=0, needs_review=10, dupes_removed=0, total_in_calendar=10, runtime_min=0.0006

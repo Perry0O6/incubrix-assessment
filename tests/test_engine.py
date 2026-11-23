@@ -404,6 +404,57 @@ class TestMilestone1Engine(unittest.TestCase):
         self.assertEqual((self.base / "outputs" / "calendar.csv").read_bytes(), csv_before)
         self.assertEqual((self.base / "state" / "engine_state.json").read_bytes(), state_before)
 
+    def test_evidence_paths_must_exist_and_utm_must_be_http_url(self) -> None:
+        cfg = json.loads(self.config_path.read_text(encoding="utf-8"))
+
+        rec = AssetRecord(
+            asset_id="ASSET-998",
+            platform="LinkedIn",
+            format="Carousel",
+            content_pillar="Creator Workflow Systems",
+            hook="Test hook",
+            caption="Test caption #CreatorWorkflow",
+            cta="Explore the workflow",
+            utm_link="https://www.incubrix.com/?utm_source=test",
+            final_file_url=str(self.base / "missing_final.mp4"),
+            source_file_url=str(self.base / "missing_source.psd"),
+            source_input=str(self.input_1),
+            rights_checked="Pending",
+            ai_label_needed="Review Required",
+            scheduled_date="2026-11-24",
+            status="Ready",
+            claim_verification_status="unverified_source_material",
+        )
+
+        status, issues = validate_asset(rec, cfg)
+
+        self.assertNotEqual(status, "Ready")
+        self.assertIn("Missing final_file_url/path for readiness", issues)
+        self.assertIn("Missing source_file_url/path for readiness", issues)
+
+        # Existing local evidence files must be accepted as evidence paths.
+        final_file = self.base / "final.mp4"
+        source_file = self.base / "source.psd"
+        final_file.write_bytes(b"test final file")
+        source_file.write_bytes(b"test source file")
+
+        rec.final_file_url = str(final_file)
+        rec.source_file_url = str(source_file)
+
+        status, issues = validate_asset(rec, cfg)
+
+        self.assertNotIn("Missing final_file_url/path for readiness", issues)
+        self.assertNotIn("Missing source_file_url/path for readiness", issues)
+        self.assertNotEqual(status, "Ready")  # Other readiness gates still apply.
+
+        # UTM must be a real HTTP/HTTPS URL, not an arbitrary string.
+        rec.utm_link = "not-a-url"
+        status, issues = validate_asset(rec, cfg)
+
+        self.assertIn("Invalid UTM link: not-a-url", issues)
+        self.assertNotEqual(status, "Ready")
+
+
     def test_asset_quality_validation_blocks_unverified_ready_status(self) -> None:
         cfg = json.loads(self.config_path.read_text(encoding="utf-8"))
         rec = AssetRecord(

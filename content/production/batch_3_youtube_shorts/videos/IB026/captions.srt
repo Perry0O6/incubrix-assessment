@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:10,000
+How do you keep vertical Shorts readable when most viewers watch on small phone screens?
+
+2
+00:00:10,000 --> 00:00:22,000
+Leave clean safe margins so key text and captions stay legible without crowding the frame.
+
+3
+00:00:22,000 --> 00:00:32,000
+Bookmark this layout tip for your next vertical Short export.
+

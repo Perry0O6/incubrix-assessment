@@ -1,0 +1,46 @@
+{
+  "asset_id": "IB013",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_sec": 35,
+  "status": "Draft",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "Spot the slowest handoff step",
+      "body": "Pinpoint where drafts stall.",
+      "bullets": [
+        "File sorting & naming",
+        "First-cut clip selection",
+        "Caption & link formatting"
+      ],
+      "vo": "Where does your team lose the most time between raw footage and a first draft?"
+    },
+    {
+      "time": "00:10-00:24",
+      "dur": 14,
+      "headline": "Keep human review at key gates",
+      "body": "[VERIFY BEFORE PUBLICATION] [REQUIRES REAL INCUBRIX SCREEN RECORDING]",
+      "bullets": [
+        "Automate routine mechanics",
+        "Verify product & factual claims",
+        "Check rights before export"
+      ],
+      "vo": "Automating routine mechanics helps, while human review protects accuracy and rights."
+    },
+    {
+      "time": "00:24-00:35",
+      "dur": 11,
+      "headline": "How does your team handle it?",
+      "body": "Share your real process below.",
+      "bullets": [
+        "Compare team workflows",
+        "Stay practical & honest",
+        "Comment with your workflow"
+      ],
+      "vo": "How does your team handle handoffs? Comment with your workflow and compare notes.",
+      "cta": "Comment with your workflow"
+    }
+  ]
+}

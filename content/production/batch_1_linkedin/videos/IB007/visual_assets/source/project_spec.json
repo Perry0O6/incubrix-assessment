@@ -1,0 +1,48 @@
+{
+  "video_id": "IB007",
+  "title": "A Practical Content Repurposing Workflow",
+  "version": "v2",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "duration_seconds": 50,
+  "max_duration_seconds": 50,
+  "status": "DRAFT",
+  "scenes": [
+    {
+      "time": "00:00-00:13",
+      "duration_sec": 13,
+      "headline": "Six steps from source video to publish",
+      "card_title": "1. Select -> 2. Moments -> 3. Platform",
+      "card_sub": "4. Adapt -> 5. Review -> 6. Publish",
+      "voiceover": "Here is a practical workflow from source video to publish-ready content in clear steps.",
+      "transition": "Workflow map"
+    },
+    {
+      "time": "00:13-00:26",
+      "duration_sec": 13,
+      "headline": "Select source, spot moments, pick platform",
+      "card_title": "Steps 1 - 3: Source, Moments & Platform",
+      "card_sub": "Align format with LinkedIn audience",
+      "voiceover": "Select your source video, identify key moments, and define how they fit LinkedIn.",
+      "transition": "Step highlight"
+    },
+    {
+      "time": "00:26-00:39",
+      "duration_sec": 13,
+      "headline": "Adapt content and complete human review",
+      "card_title": "Steps 4 - 5: Adapt & Review",
+      "card_sub": "Check claims, rights, and clarity",
+      "voiceover": "Adapt the hook and format for the channel, then review claims and rights before publishing.",
+      "transition": "Step highlight"
+    },
+    {
+      "time": "00:39-00:50",
+      "duration_sec": 11,
+      "headline": "Publish with a clear call to action",
+      "card_title": "Step 6: Publish",
+      "card_sub": "Try the workflow",
+      "voiceover": "Once verified, publish with a clear call to action. Try the workflow on your next piece.",
+      "transition": "End card"
+    }
+  ]
+}

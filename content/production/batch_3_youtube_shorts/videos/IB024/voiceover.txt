@@ -1,0 +1,6 @@
+# IB024 Voiceover Script
+Duration: 32s
+
+[00:00-00:10] Scene 1: Why do small creator teams burn out when every post relies on memory instead of a checklist?
+[00:10-00:22] Scene 2: A simple pre-export check catches missing links, rights gaps, and unverified claims early.
+[00:22-00:32] Scene 3: Share this with your editor so everyone checks the same essentials before shipping.

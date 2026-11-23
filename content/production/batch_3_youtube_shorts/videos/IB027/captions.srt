@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:10,000
+Why does deduplication matter when you refresh content from new inputs?
+
+2
+00:00:10,000 --> 00:00:22,000
+A safe refresh adds genuinely new items while keeping your existing records intact.
+
+3
+00:00:22,000 --> 00:00:32,000
+Fewer duplicates means less cleanup—explore IncuBrix to see the workflow.
+

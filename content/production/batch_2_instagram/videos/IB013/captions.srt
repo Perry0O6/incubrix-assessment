@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:10,000
+Where does your team lose the most time between raw footage and a first draft?
+
+2
+00:00:10,000 --> 00:00:24,000
+Automating routine mechanics helps, while human review protects accuracy and rights.
+
+3
+00:00:24,000 --> 00:00:35,000
+How does your team handle handoffs? Comment with your workflow and compare notes.
+

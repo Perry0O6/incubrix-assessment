@@ -1,0 +1,2001 @@
+
+================================================================================
+FILE: research/strategy/audience_platform_strategy.md
+================================================================================
+﻿# IncuBrix Audience and Platform Strategy
+
+**Status:** FROZEN WITH LIMITATIONS
+**Research basis:** Product research, IncuBrix social audit draft, competitor research, and identified growth opportunities.
+
+## 1. Target Audience
+
+### Primary Audience: Content Creators and Video-First Creators
+
+Examples:
+- YouTubers
+- Podcasters
+- Instagram creators
+- Coaches and educators
+- Personal brands
+
+Pain points:
+- Editing takes too much time
+- Inconsistent publishing
+- Difficulty repurposing long-form content
+- Need for platform-specific assets
+- Desire to increase output without increasing workload
+
+Core message:
+Turn the content you already create into more content with less editing effort.
+
+### Secondary Audience: Marketing Teams and Small Businesses
+
+Examples:
+- Startup marketing teams
+- Small businesses
+- Social media managers
+- Digital marketers
+- Content marketing teams
+
+Pain points:
+- Limited content production resources
+- Multiple social channels
+- Repetitive editing and publishing workflows
+- Difficulty scaling content production
+
+Core message:
+Create and distribute more content without building a larger content production workflow.
+
+### Tertiary Audience: Agencies and Content Professionals
+
+Examples:
+- Social media agencies
+- Video editing agencies
+- Freelance editors
+- Content marketing agencies
+
+Pain points:
+- Managing multiple clients
+- High editing workload
+- Repetitive content production
+- Scaling client deliverables
+
+Core message:
+Streamline repetitive video workflows and produce more client-ready content.
+
+---
+
+## 2. Platform Strategy
+
+### LinkedIn
+
+Role:
+B2B awareness, credibility, and consideration.
+
+Target audience:
+Marketers, founders, agencies, business owners, and content professionals.
+
+Formats:
+- Educational posts
+- Product demonstrations
+- Carousels
+- Workflow breakdowns
+- Case studies
+- Industry insights
+
+Why:
+LinkedIn is relevant for business-focused audiences and allows IncuBrix to communicate product value through educational and professional content.
+
+### Instagram
+
+Role:
+Visual discovery, engagement, and creator awareness.
+
+Target audience:
+Creators, personal brands, and video-first audiences.
+
+Formats:
+- Reels
+- Before/after demonstrations
+- Short tutorials
+- Carousels
+- Creator tips
+
+Why:
+IncuBrix's video transformation workflows are naturally visual and suitable for short-form content.
+
+### YouTube
+
+Role:
+Searchable education and product discovery.
+
+Target audience:
+Creators, marketers, businesses, and people searching for video editing and repurposing solutions.
+
+Formats:
+- Shorts
+- Tutorials
+- Product walkthroughs
+- Workflow demonstrations
+- Educational videos
+
+Why:
+YouTube supports both short-form discovery and longer demonstrations that explain product workflows in greater depth.
+
+---
+
+## 3. Content Pillars
+
+### Pillar 1 — Product Demonstrations
+Purpose: Show how IncuBrix works.
+
+Examples:
+- Turn a long video into multiple clips
+- Feature walkthroughs
+- Product workflow demonstrations
+
+### Pillar 2 — Creator Education
+Purpose: Provide value before asking the audience to use the product.
+
+Examples:
+- Hook-writing tips
+- Editing mistakes
+- Short-form video tips
+- Content creation advice
+
+### Pillar 3 — Workflow Transformation
+Purpose: Demonstrate efficiency and visible outcomes.
+
+Examples:
+- Before/after editing
+- Manual versus AI-assisted workflows
+- Content repurposing demonstrations
+
+### Pillar 4 — Content Strategy and Growth
+Purpose: Help creators and marketers improve their content strategy.
+
+Examples:
+- Platform-specific content tips
+- Repurposing strategy
+- Publishing workflows
+- Content planning
+
+### Pillar 5 — Social Proof and Community
+Purpose: Build trust.
+
+Examples:
+- Genuine customer stories
+- Creator workflows
+- Testimonials with permission
+- User-generated content
+- Case studies with verified data
+
+---
+
+## 4. Brand Voice
+
+### Characteristics
+- Practical
+- Clear
+- Confident
+- Creator-focused
+- Educational
+
+### Do
+- Use short and clear sentences.
+- Lead with a problem, insight, or result.
+- Demonstrate the product.
+- Use specific examples.
+- Make CTAs relevant to the content.
+
+### Avoid
+- Generic AI hype.
+- Unsupported performance claims.
+- Excessive technical jargon.
+- Overly promotional content.
+- Repeating the same product pitch across every post.
+
+---
+
+## 5. Proposed Posting Cadence
+
+This is a proposed launch cadence, not a verified historical posting frequency.
+
+| Platform | Frequency | Suggested Formats |
+|---|---:|---|
+| LinkedIn | 4 posts/week | Educational posts, demos, carousels |
+| Instagram | 5 posts/week | 3 Reels, 2 carousels/graphics |
+| YouTube | 3 Shorts/week | Tutorials, transformations, demos |
+
+The content engine should transform one source idea into platform-specific assets rather than simply duplicate the same content.
+
+---
+
+## 6. Social-to-Signup Conversion Funnel
+
+### Awareness
+Content:
+- Hooks
+- Educational tips
+- Creator problems
+- Platform-specific advice
+
+Goal:
+Reach new audiences.
+
+### Engagement
+Content:
+- Demonstrations
+- Before/after transformations
+- Tutorials
+- Workflow breakdowns
+
+Goal:
+Generate interest and engagement.
+
+### Consideration
+Content:
+- Product walkthroughs
+- Feature demonstrations
+- Use cases
+- Genuine testimonials
+- Workflow comparisons
+
+Goal:
+Show why IncuBrix is relevant.
+
+### Conversion
+CTA:
+- Try IncuBrix
+- Explore the product
+- Start creating
+- Visit the signup page
+
+Goal:
+Drive tracked website visits and signups.
+
+### Retention and Advocacy
+Content:
+- Advanced workflows
+- User tips
+- Customer stories
+- Community content
+
+Goal:
+Encourage continued product usage and advocacy.
+
+---
+
+## 7. Tracking
+
+Every asset should have a unique UTM-tagged link.
+
+Track:
+- Platform
+- Campaign
+- Content asset
+- Link clicks
+- Signup conversions, when analytics access is available
+- Engagement rate
+- Views/impressions
+
+UTM parameters should identify the platform, campaign, and asset so performance can be compared across content.
+
+---
+
+## 8. Assumptions and Verification Required
+
+- Audience segments are strategic hypotheses and should be validated against IncuBrix's actual customers and product analytics.
+- Platform choices are strategic recommendations, not conclusions based on verified historical performance.
+- Posting cadence is proposed.
+- Account metrics must be manually verified before being included as final evidence.
+- Product capabilities should be tested before making strong claims in published content.
+
+---
+
+## 9. Audience Prioritization
+
+The initial content strategy prioritizes content creators and video-first creators.
+
+### Primary Audience
+Content creators, YouTubers, podcasters, Instagram creators, coaches, educators, and personal brands.
+
+### Secondary Audience
+Marketing teams, small businesses, startup teams, and social media managers.
+
+### Tertiary Audience
+Agencies, freelance editors, and content professionals managing multiple clients.
+
+The initial launch content should primarily address creator pain points while also including content relevant to marketers, businesses, and agencies.
+
+Audience prioritization is a strategic hypothesis and should be validated using audience testing, product analytics, and actual signup data when available.
+
+---
+
+## 10. Proposed Content Pillar Distribution
+
+The following distribution is a proposed strategic allocation for the launch period. It is not based on historical performance data.
+
+| Content Pillar | Proposed Allocation |
+|---|---:|
+| Product Demonstrations | 25% |
+| Creator Education | 25% |
+| Workflow Transformation | 20% |
+| Content Strategy and Growth | 20% |
+| Social Proof and Community | 10% |
+| Total | 100% |
+
+The distribution should be adjusted based on audience response, engagement, product interest, and conversion performance.
+
+---
+
+## 11. Platform-Native Content Strategy
+
+### LinkedIn
+
+Primary objectives:
+- Professional awareness
+- B2B credibility
+- Product consideration
+- Educational engagement
+
+Recommended content:
+- Educational posts
+- Carousels
+- Workflow breakdowns
+- Product demonstrations
+- Creator and marketing insights
+- Verified case studies
+- Founder or team content
+
+### Instagram
+
+Primary objectives:
+- Visual discovery
+- Creator awareness
+- Engagement
+- Short-form product education
+
+Recommended content:
+- Reels
+- Before-and-after demonstrations
+- Creator tips
+- Short tutorials
+- Carousels
+- Behind-the-scenes content
+
+### YouTube
+
+Primary objectives:
+- Searchable education
+- Product discovery
+- Demonstration
+- Long-term content discoverability
+
+Recommended content:
+- Shorts
+- Tutorials
+- Product walkthroughs
+- Workflow demonstrations
+- Educational videos
+
+Content should be adapted to each platform rather than simply publishing identical assets everywhere.
+
+---
+
+## 12. Content Repurposing Workflow
+
+The content strategy should support the content engine by transforming a source idea into platform-specific assets.
+
+### Proposed Workflow
+
+1. Identify a source idea, topic, script, or workflow.
+2. Define the audience problem and primary message.
+3. Develop the core content.
+4. Adapt the content for LinkedIn.
+5. Adapt the content for Instagram.
+6. Adapt the content for YouTube Shorts.
+7. Apply platform-specific hooks, captions, formats, and CTAs.
+8. Review product claims, evidence, rights, and brand consistency.
+9. Assign campaign and UTM identifiers.
+10. Export scheduler-ready assets.
+
+Repurposing should preserve the core message while adapting the format, length, hook, caption, and CTA for each platform.
+
+---
+
+## 13. Funnel KPI Framework
+
+Metrics should be mapped to the relevant stage of the social-to-signup funnel.
+
+| Funnel Stage | Primary Metrics |
+|---|---|
+| Awareness | Reach, impressions, video views |
+| Engagement | Engagement rate, comments, shares, saves |
+| Consideration | Profile visits, link clicks, product-page visits |
+| Conversion | Signups, signup conversion rate |
+| Retention and Advocacy | Returning users, testimonials, user-generated content |
+
+### Measurement Principles
+
+- Use unique UTM parameters for each asset.
+- Track platform, campaign, and content asset.
+- Do not invent baseline values or performance targets.
+- Establish baseline performance before setting numerical targets.
+- Compare content performance using consistent measurement windows.
+- Treat signup conversion data as unavailable until analytics access is verified.
+
+---
+
+## 14. Strategy Validation
+
+The strategy should be validated through:
+
+- Audience preference testing.
+- Engagement patterns across content pillars.
+- Performance differences between content formats.
+- Link-click performance.
+- Signup conversion data, when available.
+- Qualitative audience feedback.
+
+The initial strategy is a hypothesis-driven launch framework. It should evolve based on genuine audience response and verified performance data.
+
+
+================================================================================
+FILE: research/strategy/social_opportunities.md
+================================================================================
+﻿# Three Biggest Social Media Opportunities for IncuBrix
+
+**Research status:** Strategy hypotheses informed by product research, publicly observable IncuBrix social content, competitor research, and project-owner-reported product screenshots.
+
+**Evidence limitation:** Screenshots verify visible interface elements only. They do not prove successful feature execution, automation, output quality, or performance results. Product capabilities must be tested before being claimed in published content.
+
+---
+
+## Opportunity 1 — One Idea, Multiple Content Creation Paths
+
+### Opportunity
+
+Show how a creator can begin with an idea, topic, script, or template and explore IncuBrix's visible creation paths.
+
+The objective is to demonstrate the range of visible creation options without claiming that one input automatically produces every format or that a complete cross-format workflow has been verified.
+
+### Product Evidence
+
+- The screenshot-reported dashboard shows a main prompt accepting an idea/topic, pasted script, or template.
+- The visible creation paths include Text, Audio, Video, Clips, and Editor.
+- The dashboard reportedly lists templates such as LinkedIn Content, Podcast Content, Video Content, Repurpose Video, and Niche Content.
+- Screenshot-reported product paths include:
+  - Script Assistant: `/create-text`
+  - Video Producer: `/create-video`
+  - Audio Producer: `/create-audio`
+  - Clips Producer: `/create-clips`
+- Relevant product observations: observations 1–3, 5–6.
+- Relevant evidence IDs: PE-01, PE-02, PE-03, PE-05, PE-06.
+- References:
+  - [Product Observations](../product_observations.md)
+  - [Product Evidence Register](../product_evidence_register.md)
+
+### Audience Pain Point
+
+Creators and small teams may be unsure where to begin when they have an idea, script, voiceover, or source video. They may also need to plan separate production workflows for different media types.
+
+### Content Angle
+
+Use one clearly labelled example idea and explore the visible creation paths.
+
+Show:
+1. The original idea or topic.
+2. The available creation options.
+3. The selected workflow.
+4. The visible interface and resulting output, if successfully generated and verified.
+
+Do not imply that all formats are automatically generated from one input unless the workflow is directly tested.
+
+### Example Hooks
+
+- One idea, multiple ways to create.
+- Where would you start with this content idea?
+- From a topic to a content workflow.
+- Five visible creation paths. Which one fits your next project?
+- Stop staring at a blank page. Start with an idea.
+
+### Suggested Formats
+
+- LinkedIn carousel explaining the visible creation paths.
+- Instagram Reel showing the interface and selected workflow.
+- YouTube Short showing a brief workflow demonstration.
+- Educational graphic mapping an idea to possible content workflows.
+
+### CTA
+
+Explore the available creation workflows and identify the path that fits your next content project.
+
+### Strategic Value
+
+This opportunity makes the product easier to understand, reduces uncertainty about where to begin, and creates educational content around visible product functionality.
+
+---
+
+## Opportunity 2 — Turn Creator Pain Points into Demonstrable Workflows
+
+### Opportunity
+
+Create content around common creator and marketer problems such as time-consuming editing, repetitive content production, inconsistent publishing, and difficulty repurposing existing material.
+
+Instead of relying only on feature announcements, connect a specific pain point to a visible workflow and demonstrate the product where functionality has been verified.
+
+### Audience Pain Point
+
+Creators and small marketing teams may experience:
+
+- Time-consuming editing processes.
+- Difficulty maintaining a consistent publishing schedule.
+- Repetitive work when adapting content for different platforms.
+- Fragmented workflows involving multiple tools.
+- Difficulty turning long-form material into shorter content.
+- Limited production resources.
+
+### Content Angle
+
+Start with a relatable problem and demonstrate a workflow that may help address it.
+
+Examples:
+
+1. Show a creator's starting point.
+2. Identify the repetitive or time-consuming task.
+3. Demonstrate the relevant IncuBrix workflow.
+4. Show the actual output, when successfully generated.
+5. Explain what was demonstrated and what remains dependent on the user's workflow.
+
+Use before-and-after comparisons only when both sides are genuine and the comparison is fair.
+
+### Product Evidence
+
+The product research identifies visible creation and workflow options, including:
+
+- Text creation.
+- Audio creation.
+- Video creation.
+- Clips creation.
+- Editor.
+- Content templates.
+- Script Assistant.
+- Video Producer.
+- Audio Producer.
+- Clips Producer.
+
+These observations support workflow-focused content exploration.
+
+They do not independently establish:
+- Guaranteed time savings.
+- Fully automated editing.
+- One-click multi-platform publishing.
+- Automatic generation of every content format.
+- Superior output quality.
+- Quantified productivity improvements.
+
+Any performance claim must be supported by a real test.
+
+### Example Hooks
+
+- Still doing the same editing task repeatedly?
+- One long video. What could you create from it?
+- The content workflow that takes longer than it should.
+- What happens when your content workflow becomes simpler?
+- Creators don't need more ideas. They need better workflows.
+- Your next piece of content may already exist in your source material.
+
+### Suggested Formats
+
+- Before-and-after workflow demonstration.
+- Short-form product walkthrough.
+- LinkedIn educational post.
+- Carousel explaining a repetitive creator workflow.
+- YouTube Short showing a real workflow.
+- Problem-solution video.
+
+### CTA
+
+Explore the workflow, test the relevant creation path, or try the product with your own content.
+
+### Strategic Value
+
+This opportunity connects the product to real audience problems and shifts social content from feature promotion to practical demonstrations of how creators may use the product.
+
+---
+
+## Opportunity 3 — Build Trust Through Education, Proof, and Creator Community
+
+### Opportunity
+
+Develop a content strategy that balances product promotion with creator education, genuine demonstrations, and community-oriented content.
+
+The objective is to build trust by helping the audience even when a post does not directly promote the product.
+
+### Audience Pain Point
+
+Creators and marketers may encounter:
+
+- Uncertainty about content strategy.
+- Difficulty creating strong hooks.
+- Confusion about platform-specific content formats.
+- Difficulty maintaining consistency.
+- Limited knowledge of content repurposing.
+- Skepticism toward generic AI product claims.
+- Lack of practical examples showing how tools fit into real workflows.
+
+### Content Angle
+
+Create recurring educational content that addresses practical creator problems.
+
+Content can include:
+
+- Hook-writing advice.
+- Content planning.
+- Repurposing strategies.
+- Short-form video principles.
+- Platform-specific content recommendations.
+- Editing workflow tips.
+- Common content mistakes.
+- Creator productivity advice.
+- Genuine product demonstrations.
+- Verified customer experiences, when permission and evidence are available.
+
+### Research Basis
+
+The IncuBrix social audit identified observable content themes including:
+
+- Creator productivity.
+- Workflow simplification.
+- Content repurposing.
+- Product demonstrations.
+- Educational creator advice.
+- Feature-to-benefit messaging.
+
+The competitor audit also identifies the importance of educational content, product demonstrations, workflow-focused messaging, and practical creator value.
+
+The opportunity is to make these themes more consistent and recognizable through recurring content series.
+
+### Suggested Recurring Series
+
+#### Creator Workflow Fix
+A short practical tip addressing a common creator workflow problem.
+
+#### One Recording, Multiple Content Ideas
+Educational content explaining repurposing possibilities. Product execution must be demonstrated separately before making capability claims.
+
+#### Hook Clinic
+Examples of stronger hooks and explanations of why they work.
+
+#### Creator Mistakes
+Common content-production or publishing mistakes and practical ways to improve them.
+
+#### Build With IncuBrix
+Verified product walkthroughs, development updates, and demonstrations.
+
+#### Before and After
+Genuine workflow or content comparisons using verified examples.
+
+#### Creator Questions
+Answer common audience questions through educational posts or short videos.
+
+### Example Hooks
+
+- Your first three seconds matter more than you think.
+- One of the biggest content mistakes creators make.
+- Why your content workflow feels harder than it should.
+- The difference between creating content and distributing content.
+- Stop treating every platform like the same audience.
+- What makes a short-form video easier to watch?
+
+### Suggested Formats
+
+- LinkedIn educational carousel.
+- Instagram Reel.
+- YouTube Short.
+- Educational graphic.
+- Question-based LinkedIn post.
+- Product demonstration.
+- Community question or poll.
+
+### CTA
+
+Save the tip, share your experience, comment with your workflow challenge, or explore the relevant IncuBrix feature.
+
+### Strategic Value
+
+This opportunity creates a sustainable content engine that is not dependent on promotional posts alone. It helps build audience trust, encourages interaction, and provides opportunities to introduce product demonstrations naturally.
+
+---
+
+## Summary of the Three Opportunities
+
+| Opportunity | Audience Problem | Content Approach | Strategic Goal |
+|---|---|---|---|
+| One Idea, Multiple Content Creation Paths | Uncertainty about where to begin and which workflow to use | Explore visible creation paths through examples | Product discovery |
+| Turn Creator Pain Points into Demonstrable Workflows | Repetitive, fragmented, or time-consuming content workflows | Problem-solution demonstrations | Product consideration |
+| Build Trust Through Education, Proof, and Creator Community | Need for practical guidance and skepticism toward generic AI claims | Educational series, genuine demonstrations, community content | Trust and engagement |
+
+---
+
+## Evidence and Claim Limitations
+
+- Visible product interfaces are evidence of available interface options, not successful execution.
+- Product outputs should be recorded only after they have been generated and inspected.
+- Time-saving claims require actual measurement.
+- Customer testimonials require genuine customer evidence and permission.
+- Before-and-after content must use genuine and comparable examples.
+- AI performance, quality, automation, and productivity claims must be tested before publication.
+- Social opportunities are strategic hypotheses and should be validated through audience testing and performance data.
+
+## Conclusion
+
+The three opportunities provide a balanced social content strategy:
+
+1. Make the product easier to understand through visible creation paths.
+2. Connect product workflows to real creator problems.
+3. Build trust through education, verified demonstrations, and community content.
+
+These opportunities should guide content production while maintaining a clear distinction between visible product interfaces, verified product functionality, strategic hypotheses, and measured outcomes.
+
+================================================================================
+FILE: review_package/audience_test/results_analysis.md
+================================================================================
+# IncuBrix Social Content Preference Test — Results Analysis
+
+**Responses:** 23  
+**Collection date:** November 23, 2026  
+**Dataset:** Google Forms export  
+**Privacy:** Respondent email addresses have been excluded from the analysis and anonymized dataset.
+
+## 1. Respondent familiarity with AI-powered video tools
+
+| Response | Count | Percentage |
+|---|---:|---:|
+| Very familiar — I use them regularly | 9 | 39.1% |
+| Somewhat familiar — I have used them before | 9 | 39.1% |
+| Not familiar at all | 3 | 13.0% |
+| I have heard of them but haven't used them | 2 | 8.7% |
+
+**Finding:** 18/23 respondents (78.3%) reported some practical familiarity with AI-powered video tools.
+
+## 2. Format most likely to stop scrolling
+
+| Format | Count | Percentage |
+|---|---:|---:|
+| Short video / Reel | 12 | 52.2% |
+| Text-based post | 5 | 21.7% |
+| Single-image graphic | 4 | 17.4% |
+| Carousel (multiple slides) | 2 | 8.7% |
+
+**Finding:** Short video/Reel was the top choice (12 responses, 52.2%).
+
+## 3. Most compelling content example / hook
+
+| Example | Count | Percentage |
+|---|---:|---:|
+| Instagram Carousel | 10 | 43.5% |
+| LinkedIn Carousel 2 | 8 | 34.8% |
+| LinkedIn Carousel 1 | 4 | 17.4% |
+| YouTube Short 1 | 1 | 4.3% |
+
+## 4. Content example communicating most clearly
+
+| Example | Count | Percentage |
+|---|---:|---:|
+| Instagram Carousel | 10 | 43.5% |
+| LinkedIn Carousel 2 | 4 | 17.4% |
+| YouTube Short 1 | 4 | 17.4% |
+| YouTube Short 2 | 3 | 13.0% |
+| LinkedIn Carousel 1 | 2 | 8.7% |
+
+## 5. Content most likely to make respondents explore IncuBrix
+
+| Example | Count | Percentage |
+|---|---:|---:|
+| Instagram Carousel | 12 | 52.2% |
+| LinkedIn Carousel 2 | 5 | 21.7% |
+| LinkedIn Carousel 1 | 4 | 17.4% |
+| YouTube Short 2 | 2 | 8.7% |
+
+## 6. Main reason for selecting content
+
+| Reason | Count | Percentage |
+|---|---:|---:|
+| The hook caught my attention | 14 | 60.9% |
+| The visual design was attractive | 4 | 17.4% |
+| The problem felt relatable | 3 | 13.0% |
+| The content was informative | 1 | 4.3% |
+| The solution was clearly explained | 1 | 4.3% |
+
+## 7. Call-to-action likelihood
+
+Scale: 1–5.
+
+| Rating | Count | Percentage |
+|---|---:|---:|
+| 1 | 2 | 8.7% |
+| 3 | 8 | 34.8% |
+| 4 | 10 | 43.5% |
+| 5 | 3 | 13.0% |
+
+- **Average rating:** 3.52/5
+- **Ratings of 4 or 5:** 13/23 (56.5%)
+
+## 8. Open-ended improvement feedback
+
+There were 6 non-empty responses. Responses included:
+
+- All good
+- No improvement required 
+- Nothing much to say from my side 
+- All good
+- insist the main matter directly to the audience 
+- Y
+
+Interpretation: Open-ended feedback was limited and mostly non-specific. One actionable response asked for the main message to be communicated more directly to the audience. The qualitative sample is too small to establish a broad trend.
+
+## 9. Key findings
+
+1. Short video/Reels were the most preferred scroll-stopping format.
+2. Instagram Carousel was the leading example across the compelling-content, clarity, and IncuBrix-exploration questions.
+3. The hook was the most frequently cited reason for preference.
+4. CTA likelihood was moderately positive, with more than half of respondents rating 4 or 5.
+5. Most respondents had some familiarity with AI-powered video tools.
+
+## 10. Recommendations
+
+- Prioritize short-form video for reach and scroll-stopping.
+- Use carousel content for clear, structured explanations and product exploration.
+- Strengthen the first line, opening frame, and audience-specific hook.
+- State the central message directly and early.
+- Improve CTA specificity and value proposition.
+- Treat these results as directional feedback, not a statistically representative market study.
+
+## 11. Limitations
+
+- Sample size: 23 respondents.
+- Convenience sample; representativeness is unknown.
+- Respondent identities have been removed from the analysis dataset.
+- Results reflect preferences among the tested content examples and survey wording.
+- Open-ended feedback was limited.
+
+================================================================================
+FILE: reports/final_submission_packaging_audit.txt
+================================================================================
+﻿========== FINAL SUBMISSION PACKAGING AUDIT ==========
+
+========== PACKAGE INVENTORY ==========
+
+
+FullName                                                                                                                           SizeKB
+--------                                                                                                                           ------
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\IncuBrix_Official_Workbook_POPULATED.xlsx                               40.48
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\IncuBrix_Official_Workbook_POPULATED_BEFORE_SYNC_20261123_085907.xlsx   37.23
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\populate_workbook.py                                                    32.25
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\README.md                                                                3.19
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_contact_sheets.zip                                       3051.61
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\workbook_integration_report.md                                           2.54
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\audience_test\audience_test_protocol.md                                 12.42
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\audience_test\participant_responses.csv                                   0.4
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\audience_test\results_analysis_template.md                               6.72
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\audience_test\survey_questions.md                                        7.33
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\calendar.csv                                       10.42
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\engine.log                                          0.25
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\engine_demo_config.json                             5.12
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\engine_state.json                                  20.22
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-001_draft.md                           1.25
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-002_draft.md                           1.12
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-003_draft.md                           1.27
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-004_draft.md                           1.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-005_draft.md                           1.11
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-006_draft.md                           1.17
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-007_draft.md                           1.14
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-008_draft.md                           1.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-009_draft.md                           1.17
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-010_draft.md                           1.26
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB002_final_contact_sheet.png       272.55
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB004_final_contact_sheet.png       214.12
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB007_final_contact_sheet.png        249.1
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB011_final_contact_sheet.png       195.31
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB012_final_contact_sheet.png       186.57
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB013_final_contact_sheet.png        190.4
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB014_final_contact_sheet.png       201.73
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB015_final_contact_sheet.png       203.67
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB021_contact_sheet.png             189.67
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB022_contact_sheet.png             187.32
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB023_contact_sheet.png             192.55
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB024_contact_sheet.png              186.9
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB025_contact_sheet.png                191
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB026_contact_sheet.png             188.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB027_contact_sheet.png             195.04
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB028_contact_sheet.png             191.16
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB029_contact_sheet.png             195.55
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\contact_sheets\IB030_contact_sheet.png              189.9
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\frame_1.png                             77.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\frame_2.png                              94.1
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\frame_3.png                            113.44
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\frame_4.png                             85.66
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\frame_5.png                             79.96
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\IB002_final_frame_1.png                 77.25
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\IB002_final_frame_2.png                  94.1
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\IB002_final_frame_3.png                113.38
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\IB002_final_frame_4.png                 85.66
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB002_final\IB002_final_frame_5.png                 79.96
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\frame_1.png                             88.36
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\frame_2.png                             80.01
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\frame_3.png                             88.38
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\frame_4.png                             88.37
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\frame_5.png                             70.45
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\IB004_final_frame_1.png                 88.31
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\IB004_final_frame_2.png                 86.56
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\IB004_final_frame_3.png                 80.06
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\IB004_final_frame_4.png                 88.38
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB004_final\IB004_final_frame_5.png                 70.45
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\frame_1.png                             82.62
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\frame_2.png                             82.26
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\frame_3.png                              80.8
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\frame_4.png                             78.61
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\frame_5.png                             77.68
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\IB007_final_frame_1.png                 82.66
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\IB007_final_frame_2.png                 82.25
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\IB007_final_frame_3.png                  80.8
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\IB007_final_frame_4.png                 78.57
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB007_final\IB007_final_frame_5.png                 77.68
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\frame_1.jpg                             22.13
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\frame_1.png                             68.32
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\frame_2.jpg                             21.27
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\frame_2.png                             68.34
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\frame_3.jpg                             25.61
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\frame_3.png                             63.36
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\frame_4.png                             83.45
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\frame_5.png                              81.9
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\IB011_final_frame_1.png                 68.28
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\IB011_final_frame_2.png                 68.28
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\IB011_final_frame_3.png                 63.36
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\IB011_final_frame_4.png                 83.55
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB011_final\IB011_final_frame_5.png                  81.9
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_1.jpg                             21.47
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_1.png                             65.49
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_2.jpg                              24.7
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_2.png                             65.44
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_3.jpg                              24.8
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_3.png                             79.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_4.jpg                             24.25
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_4.png                             70.07
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\frame_5.png                             68.67
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\IB012_final_frame_1.png                 65.35
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\IB012_final_frame_2.png                 65.44
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\IB012_final_frame_3.png                 79.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\IB012_final_frame_4.png                 70.07
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB012_final\IB012_final_frame_5.png                 68.67
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_1.jpg                             20.92
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_1.png                             63.59
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_2.jpg                             24.68
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_2.png                             63.48
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_3.jpg                             24.83
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_3.png                              77.9
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_4.jpg                             25.03
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_4.png                             72.92
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\frame_5.png                             72.92
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\IB013_final_frame_1.png                 63.47
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\IB013_final_frame_2.png                 63.01
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\IB013_final_frame_3.png                  77.9
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\IB013_final_frame_4.png                 72.92
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB013_final\IB013_final_frame_5.png                 72.92
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_1.jpg                             21.27
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_1.png                             64.58
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_2.jpg                              21.3
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_2.png                             64.42
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_3.jpg                             24.11
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_3.png                             74.83
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_4.jpg                             23.39
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_4.png                             66.92
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\frame_5.png                             65.86
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\IB014_final_frame_1.png                 64.58
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\IB014_final_frame_2.png                 64.42
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\IB014_final_frame_3.png                 74.83
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\IB014_final_frame_4.png                 66.92
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB014_final\IB014_final_frame_5.png                 65.86
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_1.jpg                             21.62
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_1.png                             66.78
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_2.jpg                             21.63
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_2.png                             66.05
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_3.jpg                             24.88
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_3.png                             77.94
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_4.jpg                             23.12
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_4.png                             65.93
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\frame_5.png                             64.79
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\IB015_final_frame_1.png                 66.69
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\IB015_final_frame_2.png                 66.05
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\IB015_final_frame_3.png                 77.94
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\IB015_final_frame_4.png                 65.93
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB015_final\IB015_final_frame_5.png                 64.79
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\frame_1.jpg                                   21.74
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\frame_1.png                                   69.62
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\frame_2.jpg                                   21.38
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\frame_2.png                                   69.54
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\frame_3.jpg                                   24.43
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\frame_3.png                                   68.12
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\frame_4.png                                   74.82
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\frame_5.png                                   73.91
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\IB021_frame_1.png                             69.51
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\IB021_frame_2.png                             69.51
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\IB021_frame_3.png                             68.12
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\IB021_frame_4.png                             74.84
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB021\IB021_frame_5.png                             73.91
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\frame_1.jpg                                   21.88
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\frame_1.png                                   69.47
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\frame_2.jpg                                   21.04
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\frame_2.png                                   69.44
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\frame_3.jpg                                   23.08
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\frame_3.png                                   67.86
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\frame_4.png                                   69.99
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\frame_5.png                                   68.77
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\IB022_frame_1.png                             69.44
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\IB022_frame_2.png                             69.44
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\IB022_frame_3.png                             67.86
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\IB022_frame_4.png                             69.93
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB022\IB022_frame_5.png                             68.77
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\frame_1.jpg                                   21.45
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\frame_1.png                                   68.78
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\frame_2.jpg                                   20.79
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\frame_2.png                                    68.8
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\frame_3.jpg                                   24.65
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\frame_3.png                                   67.74
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\frame_4.png                                   75.68
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\frame_5.png                                   74.31
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\IB023_frame_1.png                             68.81
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\IB023_frame_2.png                              68.8
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\IB023_frame_3.png                             67.74
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\IB023_frame_4.png                             75.68
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB023\IB023_frame_5.png                             74.31
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_1.jpg                                   21.91
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_1.png                                   69.52
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_2.jpg                                    21.5
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_2.png                                    69.6
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_3.jpg                                   21.51
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_3.png                                   68.85
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_4.jpg                                    23.2
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_4.png                                   70.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\frame_5.png                                   68.75
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\IB024_frame_1.png                             69.57
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\IB024_frame_2.png                              69.6
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\IB024_frame_3.png                             68.85
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\IB024_frame_4.png                             70.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB024\IB024_frame_5.png                             68.75
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_1.jpg                                    20.5
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_1.png                                   64.78
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_2.jpg                                   21.27
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_2.png                                    64.8
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_3.jpg                                   21.21
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_3.png                                   68.06
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_4.jpg                                   24.29
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_4.png                                   75.55
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\frame_5.png                                   73.98
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\IB025_frame_1.png                             64.78
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\IB025_frame_2.png                              64.8
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\IB025_frame_3.png                             68.06
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\IB025_frame_4.png                             75.55
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB025\IB025_frame_5.png                             73.98
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_1.jpg                                    20.8
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_1.png                                    66.3
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_2.jpg                                   20.17
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_2.png                                   66.35
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_3.jpg                                   20.17
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_3.png                                   64.93
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_4.jpg                                   24.03
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_4.png                                   73.24
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\frame_5.png                                   72.09
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\IB026_frame_1.png                             66.34
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\IB026_frame_2.png                             66.35
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\IB026_frame_3.png                             64.93
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\IB026_frame_4.png                             73.24
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB026\IB026_frame_5.png                             72.09
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_1.jpg                                   22.92
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_1.png                                   74.31
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_2.jpg                                   21.47
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_2.png                                   74.36
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_3.jpg                                   21.48
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_3.png                                   69.76
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_4.jpg                                   23.41
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_4.png                                   71.12
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\frame_5.png                                   69.61
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\IB027_frame_1.png                             74.33
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\IB027_frame_2.png                             74.36
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\IB027_frame_3.png                             69.76
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\IB027_frame_4.png                             71.12
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB027\IB027_frame_5.png                             69.61
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_1.jpg                                   21.55
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_1.png                                   68.34
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_2.jpg                                   21.48
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_2.png                                   68.33
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_3.jpg                                   21.42
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_3.png                                   68.64
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_4.jpg                                   23.57
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_4.png                                   73.13
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\frame_5.png                                    71.3
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\IB028_frame_1.png                             68.32
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\IB028_frame_2.png                             68.33
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\IB028_frame_3.png                             68.64
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\IB028_frame_4.png                             73.13
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB028\IB028_frame_5.png                              71.3
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_1.jpg                                   21.82
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_1.png                                   69.35
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_2.jpg                                   21.89
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_2.png                                   69.32
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_3.jpg                                   21.96
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_3.png                                   70.99
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_4.jpg                                   24.46
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_4.png                                    75.1
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\frame_5.png                                   73.95
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\IB029_frame_1.png                             69.33
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\IB029_frame_2.png                             69.32
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\IB029_frame_3.png                             70.99
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\IB029_frame_4.png                              75.1
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB029\IB029_frame_5.png                             73.95
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_1.jpg                                   21.11
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_1.png                                      67
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_2.jpg                                   20.93
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_2.png                                   67.03
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_3.jpg                                   20.95
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_3.png                                   66.87
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_4.jpg                                   24.16
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_4.png                                    74.5
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\frame_5.png                                   73.35
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\IB030_frame_1.png                             67.05
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\IB030_frame_2.png                             67.03
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\IB030_frame_3.png                             66.87
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\IB030_frame_4.png                              74.5
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\video_visual_review\IB030\IB030_frame_5.png                             73.35
+
+
+
+
+========== SUSPICIOUS FILES ==========
+
+
+FullName                                                                                                                          Length
+--------                                                                                                                          ------
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\IncuBrix_Official_Workbook_POPULATED_BEFORE_SYNC_20261123_085907.xlsx  38124
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\engine.log                                          257
+
+
+
+
+========== PACKAGE SIZE ==========
+
+File count: 278
+Total size MB: 20.66
+
+========== REQUIRED COMPONENTS ==========
+
+[PASS] .\review_package\README.md
+[PASS] .\review_package\IncuBrix_Official_Workbook_POPULATED.xlsx
+[PASS] .\review_package\populate_workbook.py
+[PASS] .\review_package\workbook_integration_report.md
+[PASS] .\review_package\video_visual_contact_sheets.zip
+[PASS] .\review_package\audience_test
+[PASS] .\review_package\evidence\engine_demo
+[PASS] .\review_package\video_visual_review
+
+========== AUDIT COMPLETE ==========
+
+Read-only audit. No package files were modified or deleted.
+
+================================================================================
+FILE: engine_demo_audit_20261123_082404.txt
+================================================================================
+��= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+ 
+ I N C U B R I X   E N G I N E   D E M O N S T R A T I O N   A U D I T 
+ 
+ G e n e r a t e d :   1 1 / 2 3 / 2 0 2 6   0 8 : 2 4 : 0 4 
+ 
+ = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+ 
+ 
+ [ 1 ]   R E V I E W   P A C K A G E   E N G I N E   D E M O   F I L E S 
+ 
+ 
+ 
+ F u l l N a m e                                                                                                                                                                                                       L e n g t h   L a s t W r i t e T i m e             
+ 
+ - - - - - - - -                                                                                                                                                                                                       - - - - - -   - - - - - - - - - - - - -             
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ c a l e n d a r . c s v                               1 0 6 6 5   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ e n g i n e . l o g                                       2 5 7   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ e n g i n e _ d e m o _ c o n f i g . j s o n           5 2 3 8   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ e n g i n e _ s t a t e . j s o n                     2 0 7 0 4   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 1 _ d r a f t . m d       1 2 7 6   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 2 _ d r a f t . m d       1 1 5 1   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 3 _ d r a f t . m d       1 3 0 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 4 _ d r a f t . m d       1 2 4 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 5 _ d r a f t . m d       1 1 3 6   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 6 _ d r a f t . m d       1 2 0 2   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 7 _ d r a f t . m d       1 1 7 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 8 _ d r a f t . m d       1 2 3 8   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 9 _ d r a f t . m d       1 2 0 2   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 1 0 _ d r a f t . m d       1 2 9 1   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [ 2 ]   O U T P U T   E N G I N E   D E M O   F I L E S 
+ 
+ 
+ 
+ F u l l N a m e                                                                                                                                                                       L e n g t h   L a s t W r i t e T i m e             
+ 
+ - - - - - - - -                                                                                                                                                                       - - - - - -   - - - - - - - - - - - - -             
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ c a l e n d a r . c s v                               1 0 6 6 5   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ e n g i n e . l o g                                       2 5 7   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ e n g i n e _ d e m o _ c o n f i g . j s o n           5 2 3 8   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ e n g i n e _ s t a t e . j s o n                     2 0 7 0 4   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 1 _ d r a f t . m d       1 2 7 6   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 2 _ d r a f t . m d       1 1 5 1   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 3 _ d r a f t . m d       1 3 0 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 4 _ d r a f t . m d       1 2 4 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 5 _ d r a f t . m d       1 1 3 6   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 6 _ d r a f t . m d       1 2 0 2   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 7 _ d r a f t . m d       1 1 7 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 8 _ d r a f t . m d       1 2 3 8   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 9 _ d r a f t . m d       1 2 0 2   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ o u t p u t s \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 1 0 _ d r a f t . m d       1 2 9 1   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [ 3 ]   C O N F I G U R A T I O N   F I L E 
+ 
+ { 
+ 
+         " b r a n d _ n a m e " :     " I n c u B r i x " , 
+ 
+         " t a r g e t _ r e g i o n s " :     [ 
+ 
+                                                       " U n i t e d   S t a t e s " , 
+ 
+                                                       " C a n a d a " , 
+ 
+                                                       " U n i t e d   K i n g d o m " , 
+ 
+                                                       " I r e l a n d " , 
+ 
+                                                       " A u s t r a l i a " , 
+ 
+                                                       " N e w   Z e a l a n d " , 
+ 
+                                                       " S i n g a p o r e " 
+ 
+                                               ] , 
+ 
+         " t a r g e t _ a u d i e n c e " :     [ 
+ 
+                                                         " P o d c a s t e r s " , 
+ 
+                                                         " Y o u T u b e r s " , 
+ 
+                                                         " E x p e r t - l e d   c r e a t o r s " , 
+ 
+                                                         " E d i t o r s " , 
+ 
+                                                         " S m a l l   c o n t e n t   t e a m s " 
+ 
+                                                 ] , 
+ 
+         " c o n t e n t _ p i l l a r s " :     [ 
+ 
+                                                         " C r e a t o r   W o r k f l o w   S y s t e m s " , 
+ 
+                                                         " R e p u r p o s i n g   \ u 0 0 2 6   D i s t r i b u t i o n " , 
+ 
+                                                         " A u d i e n c e   R e t e n t i o n   \ u 0 0 2 6   H o o k s " , 
+ 
+                                                         " P r o d u c t i o n   Q u a l i t y   \ u 0 0 2 6   R i g h t s " , 
+ 
+                                                         " G r o w t h   \ u 0 0 2 6   S i g n - U p   C o n v e r s i o n " 
+ 
+                                                 ] , 
+ 
+         " p l a t f o r m s " :     { 
+ 
+                                             " L i n k e d I n " :     { 
+ 
+                                                                               " a l l o w e d _ f o r m a t s " :     [ 
+ 
+                                                                                                                               " C a r o u s e l " , 
+ 
+                                                                                                                               " G r a p h i c " 
+ 
+                                                                                                                       ] , 
+ 
+                                                                               " m a x _ h a s h t a g s " :     5 , 
+ 
+                                                                               " f i t _ r e a s o n " :     " R e a c h e s   e x p e r t - l e d   c r e a t o r s ,   e d i t o r s ,   a n d   s m a l l   c o n t e n t   t e a m s   f o c u s e d   o n   r e p e a t a b l e   w o r k f l o w s . " 
+ 
+                                                                       } , 
+ 
+                                             " Y o u T u b e   S h o r t s " :     { 
+ 
+                                                                                           " a l l o w e d _ f o r m a t s " :     [ 
+ 
+                                                                                                                                           " S h o r t   v i d e o " 
+ 
+                                                                                                                                   ] , 
+ 
+                                                                                           " m a x _ h a s h t a g s " :     5 , 
+ 
+                                                                                           " m a x _ d u r a t i o n _ s e c o n d s " :     6 0 , 
+ 
+                                                                                           " f i t _ r e a s o n " :     " N a t i v e   s h o r t - f o r m   v i d e o   d i s c o v e r y   f o r   Y o u T u b e r s ,   p o d c a s t e r s ,   a n d   v i s u a l   l e a r n e r s . " 
+ 
+                                                                                   } , 
+ 
+                                             " I n s t a g r a m " :     { 
+ 
+                                                                                 " a l l o w e d _ f o r m a t s " :     [ 
+ 
+                                                                                                                                 " S h o r t   v i d e o " , 
+ 
+                                                                                                                                 " C a r o u s e l " , 
+ 
+                                                                                                                                 " G r a p h i c " 
+ 
+                                                                                                                         ] , 
+ 
+                                                                                 " m a x _ h a s h t a g s " :     8 , 
+ 
+                                                                                 " m a x _ d u r a t i o n _ s e c o n d s " :     6 0 , 
+ 
+                                                                                 " f i t _ r e a s o n " :     " S t r o n g   v i s u a l   f o r m a t   f o r   c a r o u s e l s ,   g r a p h i c s ,   a n d   s h o r t   c l i p s   a m o n g   c r e a t o r s   a n d   e d i t o r s . " 
+ 
+                                                                         } , 
+ 
+                                             " X " :     { 
+ 
+                                                                 " a l l o w e d _ f o r m a t s " :     [ 
+ 
+                                                                                                                 " G r a p h i c " 
+ 
+                                                                                                         ] , 
+ 
+                                                                 " m a x _ h a s h t a g s " :     3 , 
+ 
+                                                                 " f i t _ r e a s o n " :     " F a s t - m o v i n g   c r e a t o r   a n d   t e c h / m e d i a   d i s c u s s i o n   f o r   c o n c i s e   t a k e a w a y s   a n d   t h r e a d s / p o s t s . " 
+ 
+                                                         } 
+ 
+                                     } , 
+ 
+         " b r a n d _ v o i c e _ r u l e s " :     [ 
+ 
+                                                             " D i r e c t ,   p r a c t i c a l ,   a n d   h e l p f u l � � �  � � � � w r i t t e n   f o r   w o r k i n g   c r e a t o r s ,   e d i t o r s ,   a n d   s m a l l   t e a m s . " , 
+ 
+                                                             " N e v e r   i n v e n t   p r o d u c t   f e a t u r e s ,   m e t r i c s ,   t e s t i m o n i a l s ,   o r   c u s t o m e r   n a m e s . " , 
+ 
+                                                             " C l e a r l y   s e p a r a t e   v e r i f i e d   f a c t s   f r o m   i d e a s   o r   u n v e r i f i e d   s o u r c e   s t a t e m e n t s . " 
+ 
+                                                     ] , 
+ 
+         " c t a _ r u l e s " :     { 
+ 
+                                             " a l l o w e d _ a c t i o n s " :     [ 
+ 
+                                                                                             " E x p l o r e   t h e   w o r k f l o w " , 
+ 
+                                                                                             " R e a d   t h e   b r e a k d o w n " , 
+ 
+                                                                                             " T e s t   t h e   c h e c k l i s t " , 
+ 
+                                                                                             " L e a r n   m o r e " 
+ 
+                                                                                     ] , 
+ 
+                                             " r e q u i r e _ u t m _ l i n k " :     t r u e 
+ 
+                                     } , 
+ 
+         " u t m _ c o n f i g " :     { 
+ 
+                                               " b a s e _ u r l " :     " h t t p s : / / w w w . i n c u b r i x . c o m / " , 
+ 
+                                               " u t m _ s o u r c e " :     " s o c i a l _ e n g i n e " , 
+ 
+                                               " u t m _ m e d i u m " :     " o r g a n i c _ s o c i a l " , 
+ 
+                                               " u t m _ c a m p a i g n " :     " o p t i o n 2 _ m i l e s t o n e 1 " 
+ 
+                                       } , 
+ 
+         " p a t h s " :     { 
+ 
+                                     " a s s e t s _ d i r " :     " o u t p u t s \ \ e n g i n e _ d e m o \ \ a s s e t s " , 
+ 
+                                     " c a l e n d a r _ c s v " :     " o u t p u t s \ \ e n g i n e _ d e m o \ \ c a l e n d a r . c s v " , 
+ 
+                                     " s t a t e _ f i l e " :     " o u t p u t s \ \ e n g i n e _ d e m o \ \ e n g i n e _ s t a t e . j s o n " , 
+ 
+                                     " l o g _ f i l e " :     " o u t p u t s \ \ e n g i n e _ d e m o \ \ e n g i n e . l o g " 
+ 
+                             } , 
+ 
+         " d e d u p l i c a t i o n " :     { 
+ 
+                                                     " s k i p _ e x a c t _ d u p l i c a t e s " :     t r u e , 
+ 
+                                                     " p r e s e r v e _ e x i s t i n g _ o n _ r e f r e s h " :     t r u e 
+ 
+                                             } , 
+ 
+         " g e n e r a t i o n " :     { 
+ 
+                                               " m i n _ a s s e t s _ p e r _ i n p u t " :     1 0 , 
+ 
+                                               " m i n _ p l a t f o r m s _ p e r _ r u n " :     3 , 
+ 
+                                               " d e f a u l t _ s c h e d u l e d _ s t a r t _ d a t e " :     " 2 0 2 6 - 1 1 - 2 4 " 
+ 
+                                       } 
+ 
+ } 
+ 
+ 
+ [ 4 ]   E N G I N E   S T A T E 
+ 
+ { 
+     " p r o c e s s e d _ i n p u t s " :   [ 
+         { 
+             " d i g e s t " :   " a 1 a 2 f 8 0 1 7 9 0 4 b 5 5 9 " , 
+             " s o u r c e _ l a b e l " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " r u n _ t y p e " :   " n o r m a l " 
+         } 
+     ] , 
+     " s e e n _ f i n g e r p r i n t s " :   [ 
+         " c e 7 1 6 c 3 4 b f 5 b a a d 9 " , 
+         " 2 a c 4 7 e 1 4 e f 4 e 1 f b e " , 
+         " 6 f c c a 9 a b 6 c 5 3 8 4 9 5 " , 
+         " e 5 e 0 f 4 1 c b 0 7 b 1 d 8 8 " , 
+         " 5 0 1 c d 0 2 e 5 8 e a 9 1 8 f " , 
+         " 2 e 9 4 b 1 8 2 b a c c 9 b 1 4 " , 
+         " 2 a 8 b f a 6 6 2 1 e 6 a 7 0 7 " , 
+         " 9 b e b 4 9 6 8 3 f 9 9 f 5 7 f " , 
+         " e 6 4 b 8 a 4 6 f b b 3 7 8 4 b " , 
+         " 2 4 3 2 8 b 3 3 3 3 e d f 8 3 a " 
+     ] , 
+     " a s s e t s " :   [ 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 1 " , 
+             " p l a t f o r m " :   " L i n k e d I n " , 
+             " f o r m a t " :   " C a r o u s e l " , 
+             " c o n t e n t _ p i l l a r " :   " C r e a t o r   W o r k f l o w   S y s t e m s " , 
+             " h o o k " :   " S l i d e   1 :   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   � �    p r a c t i c a l   n o t e s   f o r   p o d c a s t e r s ,   Y o u T u b e r s ,   a n d   c o n t e n t   l e a d s " , 
+             " c a p t i o n " :   " C a r o u s e l   s t r u c t u r e   ( S l i d e s   1 - 5 ) :   F r a m e   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   a r o u n d   r e p e a t a b l e   s t e p s   f r o m   s o u r c e   i n p u t :   P o d c a s t e r s ,   Y o u T u b e r s ,   a n d   s m a l l   c o n t e n t   t e a m s   o f t e n   s p e n d   h o u r s   t u r n i n g   a   s i n g l e   l o n g   r e c o r d i n g   o r   a r t i c l e   i n t o   s h o r t   c l i p s   a n d   s o c i a l   p o s t s .   B r e a k i n g   l o n g   m a t e r i a l   i n t o   f o c u s e d . . .   C l a r i f y   w h a t   i s   t e s t e d   v s .   w h a t   n e e d s   v e r i f i c a t i o n .   # C o n t e n t S t r a t e g y   # C r e a t o r E c o n o m y   # L i n k e d I n " , 
+             " c t a " :   " T e s t   t h e   c h e c k l i s t " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = l i n k e d i n _ c a r o u s e l _ a s s e t - 0 0 1 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 4 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " c e 7 1 6 c 3 4 b f 5 b a a d 9 " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 2 " , 
+             " p l a t f o r m " :   " L i n k e d I n " , 
+             " f o r m a t " :   " G r a p h i c " , 
+             " c o n t e n t _ p i l l a r " :   " R e p u r p o s i n g   &   D i s t r i b u t i o n " , 
+             " h o o k " :   " V i s u a l   s u m m a r y :   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t '   k e y   t a k e a w a y   f o r   s m a l l   c o n t e n t   t e a m s   ( v 1 ) " , 
+             " c a p t i o n " :   " S i n g l e - g r a p h i c   l a y o u t   f o r   L i n k e d I n   f o c u s i n g   o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t ' :   A   s t r o n g   o p e n i n g   l i n e   o r   f i r s t   t w o   s e c o n d s   f r a m e s   w h y   t h e   t o p i c   m a t t e r s   t o   t h e   v i e w e r .   D i f f e r e n t   f o r m a t s � �  s u c h   a s   s h o r t   v i d e o s ,   c a r o u s e l s ,   g r a p h i c s ,   a n d   t e x t   p o s t s � �  r e q u i r e . . .   K e e p   t e x t   c o n c i s e   a n d   l e g i b l e   o n   m o b i l e .   # C r e a t o r O p s   # C o n t e n t D e s i g n " , 
+             " c t a " :   " L e a r n   m o r e " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = l i n k e d i n _ g r a p h i c _ a s s e t - 0 0 2 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 4 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " 2 a c 4 7 e 1 4 e f 4 e 1 f b e " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 3 " , 
+             " p l a t f o r m " :   " Y o u T u b e   S h o r t s " , 
+             " f o r m a t " :   " S h o r t   v i d e o " , 
+             " c o n t e n t _ p i l l a r " :   " A u d i e n c e   R e t e n t i o n   &   H o o k s " , 
+             " h o o k " :   " [ 0 - 2 s   S p o k e n   H o o k ]   W h y   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s '   s l o w s   d o w n   c r e a t o r   t e a m s   ( a n d   h o w   t o   s t r u c t u r e   a   4 5 s   c l i p ) " , 
+             " c a p t i o n " :   " S c r i p t   b e a t s   ( < = 6 0 s ) :   1 )   H o o k   o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' .   2 )   S h o w   k e y   t a k e a w a y   f r o m   s o u r c e :   O n l y   s t a t e   p r o d u c t   c a p a b i l i t i e s   t h a t   h a v e   b e e n   d i r e c t l y   o b s e r v e d   a n d   v e r i f i e d .   C o n f i r m   m u s i c ,   v i s u a l   m e d i a ,   r i g h t s   c l e a r a n c e ,   a n d   A I   l a b e l i n g   r u l e s   b e f o r e   c o n s i d e r i n g   a n y   a s s e t . . .   3 )   P r a c t i c a l   n e x t   s t e p   f o r   e d i t o r s   &   p o d c a s t e r s .   # C r e a t o r W o r k f l o w   # Y o u T u b e S h o r t s   # V i d e o E d i t i n g " , 
+             " c t a " :   " R e a d   t h e   b r e a k d o w n " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = y o u t u b e _ s h o r t s _ s h o r t _ v i d e o _ a s s e t - 0 0 3 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 5 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " 6 f c c a 9 a b 6 c 5 3 8 4 9 5 " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 4 " , 
+             " p l a t f o r m " :   " I n s t a g r a m " , 
+             " f o r m a t " :   " S h o r t   v i d e o " , 
+             " c o n t e n t _ p i l l a r " :   " P r o d u c t i o n   Q u a l i t y   &   R i g h t s " , 
+             " h o o k " :   " [ 0 - 2 s   V i s u a l   H o o k ]   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   � �    o n e   q u i c k   w o r k f l o w   s h i f t   f o r   s m a l l   c o n t e n t   t e a m s " , 
+             " c a p t i o n " :   " R e e l   o u t l i n e   ( < = 6 0 s ) :   V i s u a l   c u e   o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   +   s o u r c e   n o t e :   P o d c a s t e r s ,   Y o u T u b e r s ,   a n d   s m a l l   c o n t e n t   t e a m s   o f t e n   s p e n d   h o u r s   t u r n i n g   a   s i n g l e   l o n g   r e c o r d i n g   o r   a r t i c l e   i n t o   s h o r t   c l i p s   a n d   s o c i a l   p o s t s .   B r e a k i n g   l o n g   m a t e r i a l   i n t o   f o c u s e d . . .   S a v e   t h i s   f o r   y o u r   n e x t   e d i t   p a s s .   # C o n t e n t C r e a t o r s   # R e e l s T i p s   # C r e a t o r S y s t e m s " , 
+             " c t a " :   " E x p l o r e   t h e   w o r k f l o w " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = i n s t a g r a m _ s h o r t _ v i d e o _ a s s e t - 0 0 4 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 5 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " e 5 e 0 f 4 1 c b 0 7 b 1 d 8 8 " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 5 " , 
+             " p l a t f o r m " :   " I n s t a g r a m " , 
+             " f o r m a t " :   " C a r o u s e l " , 
+             " c o n t e n t _ p i l l a r " :   " G r o w t h   &   S i g n - U p   C o n v e r s i o n " , 
+             " h o o k " :   " Q u i c k   n o t e   o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t '   f o r   c r e a t o r s   &   e d i t o r s " , 
+             " c a p t i o n " :   " C o n c i s e   I n s t a g r a m   p o s t   o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t ' :   A   s t r o n g   o p e n i n g   l i n e   o r   f i r s t   t w o   s e c o n d s   f r a m e s   w h y   t h e   t o p i c   m a t t e r s   t o   t h e   v i e w e r .   D i f f e r e n t   f o r m a t s � �  s u c h   a s   s h o r t   v i d e o s ,   c a r o u s e l s ,   g r a p h i c s ,   a n d   t e x t   p o s t s � �  r e q u i r e . . .   O n l y   s h a r e   v e r i f i e d   p r o d u c t   b e h a v i o r   o n c e   t e s t e d   d i r e c t l y .   # C r e a t o r T i p s   # W o r k f l o w " , 
+             " c t a " :   " R e a d   t h e   b r e a k d o w n " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = i n s t a g r a m _ c a r o u s e l _ a s s e t - 0 0 5 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 6 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " 5 0 1 c d 0 2 e 5 8 e a 9 1 8 f " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 6 " , 
+             " p l a t f o r m " :   " I n s t a g r a m " , 
+             " f o r m a t " :   " G r a p h i c " , 
+             " c o n t e n t _ p i l l a r " :   " C r e a t o r   W o r k f l o w   S y s t e m s " , 
+             " h o o k " :   " V i s u a l   s u m m a r y :   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s '   k e y   t a k e a w a y   f o r   s m a l l   c o n t e n t   t e a m s   ( v 1 ) " , 
+             " c a p t i o n " :   " S i n g l e - g r a p h i c   l a y o u t   f o r   I n s t a g r a m   f o c u s i n g   o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' :   O n l y   s t a t e   p r o d u c t   c a p a b i l i t i e s   t h a t   h a v e   b e e n   d i r e c t l y   o b s e r v e d   a n d   v e r i f i e d .   C o n f i r m   m u s i c ,   v i s u a l   m e d i a ,   r i g h t s   c l e a r a n c e ,   a n d   A I   l a b e l i n g   r u l e s   b e f o r e   c o n s i d e r i n g   a n y   a s s e t . . .   K e e p   t e x t   c o n c i s e   a n d   l e g i b l e   o n   m o b i l e .   # C r e a t o r O p s   # C o n t e n t D e s i g n " , 
+             " c t a " :   " L e a r n   m o r e " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = i n s t a g r a m _ g r a p h i c _ a s s e t - 0 0 6 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 6 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " 2 e 9 4 b 1 8 2 b a c c 9 b 1 4 " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 7 " , 
+             " p l a t f o r m " :   " X " , 
+             " f o r m a t " :   " G r a p h i c " , 
+             " c o n t e n t _ p i l l a r " :   " R e p u r p o s i n g   &   D i s t r i b u t i o n " , 
+             " h o o k " :   " V i s u a l   s u m m a r y :   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   k e y   t a k e a w a y   f o r   s m a l l   c o n t e n t   t e a m s   ( v 1 ) " , 
+             " c a p t i o n " :   " S i n g l e - g r a p h i c   l a y o u t   f o r   X   f o c u s i n g   o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s ' :   P o d c a s t e r s ,   Y o u T u b e r s ,   a n d   s m a l l   c o n t e n t   t e a m s   o f t e n   s p e n d   h o u r s   t u r n i n g   a   s i n g l e   l o n g   r e c o r d i n g   o r   a r t i c l e   i n t o   s h o r t   c l i p s   a n d   s o c i a l   p o s t s .   B r e a k i n g   l o n g   m a t e r i a l   i n t o   f o c u s e d . . .   K e e p   t e x t   c o n c i s e   a n d   l e g i b l e   o n   m o b i l e .   # C r e a t o r O p s   # C o n t e n t D e s i g n " , 
+             " c t a " :   " L e a r n   m o r e " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = x _ g r a p h i c _ a s s e t - 0 0 7 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 7 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " 2 a 8 b f a 6 6 2 1 e 6 a 7 0 7 " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 8 " , 
+             " p l a t f o r m " :   " L i n k e d I n " , 
+             " f o r m a t " :   " C a r o u s e l " , 
+             " c o n t e n t _ p i l l a r " :   " A u d i e n c e   R e t e n t i o n   &   H o o k s " , 
+             " h o o k " :   " S l i d e   1 :   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t '   � �    p r a c t i c a l   n o t e s   f o r   p o d c a s t e r s ,   Y o u T u b e r s ,   a n d   c o n t e n t   l e a d s " , 
+             " c a p t i o n " :   " C a r o u s e l   s t r u c t u r e   ( S l i d e s   1 - 5 ) :   F r a m e   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t '   a r o u n d   r e p e a t a b l e   s t e p s   f r o m   s o u r c e   i n p u t :   A   s t r o n g   o p e n i n g   l i n e   o r   f i r s t   t w o   s e c o n d s   f r a m e s   w h y   t h e   t o p i c   m a t t e r s   t o   t h e   v i e w e r .   D i f f e r e n t   f o r m a t s � �  s u c h   a s   s h o r t   v i d e o s ,   c a r o u s e l s ,   g r a p h i c s ,   a n d   t e x t   p o s t s � �  r e q u i r e . . .   C l a r i f y   w h a t   i s   t e s t e d   v s .   w h a t   n e e d s   v e r i f i c a t i o n .   # C o n t e n t S t r a t e g y   # C r e a t o r E c o n o m y   # L i n k e d I n " , 
+             " c t a " :   " T e s t   t h e   c h e c k l i s t " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = l i n k e d i n _ c a r o u s e l _ a s s e t - 0 0 8 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 7 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " 9 b e b 4 9 6 8 3 f 9 9 f 5 7 f " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 0 9 " , 
+             " p l a t f o r m " :   " L i n k e d I n " , 
+             " f o r m a t " :   " G r a p h i c " , 
+             " c o n t e n t _ p i l l a r " :   " P r o d u c t i o n   Q u a l i t y   &   R i g h t s " , 
+             " h o o k " :   " V i s u a l   s u m m a r y :   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s '   k e y   t a k e a w a y   f o r   s m a l l   c o n t e n t   t e a m s   ( v 2 ) " , 
+             " c a p t i o n " :   " S i n g l e - g r a p h i c   l a y o u t   f o r   L i n k e d I n   f o c u s i n g   o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' :   O n l y   s t a t e   p r o d u c t   c a p a b i l i t i e s   t h a t   h a v e   b e e n   d i r e c t l y   o b s e r v e d   a n d   v e r i f i e d .   C o n f i r m   m u s i c ,   v i s u a l   m e d i a ,   r i g h t s   c l e a r a n c e ,   a n d   A I   l a b e l i n g   r u l e s   b e f o r e   c o n s i d e r i n g   a n y   a s s e t . . .   K e e p   t e x t   c o n c i s e   a n d   l e g i b l e   o n   m o b i l e .   # C r e a t o r O p s   # C o n t e n t D e s i g n " , 
+             " c t a " :   " L e a r n   m o r e " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = l i n k e d i n _ g r a p h i c _ a s s e t - 0 0 9 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 8 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " e 6 4 b 8 a 4 6 f b b 3 7 8 4 b " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } , 
+         { 
+             " a s s e t _ i d " :   " A S S E T - 0 1 0 " , 
+             " p l a t f o r m " :   " Y o u T u b e   S h o r t s " , 
+             " f o r m a t " :   " S h o r t   v i d e o " , 
+             " c o n t e n t _ p i l l a r " :   " G r o w t h   &   S i g n - U p   C o n v e r s i o n " , 
+             " h o o k " :   " [ 0 - 2 s   S p o k e n   H o o k ]   W h y   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   s l o w s   d o w n   c r e a t o r   t e a m s   ( a n d   h o w   t o   s t r u c t u r e   a   4 5 s   c l i p ) " , 
+             " c a p t i o n " :   " S c r i p t   b e a t s   ( < = 6 0 s ) :   1 )   H o o k   o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s ' .   2 )   S h o w   k e y   t a k e a w a y   f r o m   s o u r c e :   P o d c a s t e r s ,   Y o u T u b e r s ,   a n d   s m a l l   c o n t e n t   t e a m s   o f t e n   s p e n d   h o u r s   t u r n i n g   a   s i n g l e   l o n g   r e c o r d i n g   o r   a r t i c l e   i n t o   s h o r t   c l i p s   a n d   s o c i a l   p o s t s .   B r e a k i n g   l o n g   m a t e r i a l   i n t o   f o c u s e d . . .   3 )   P r a c t i c a l   n e x t   s t e p   f o r   e d i t o r s   &   p o d c a s t e r s .   # C r e a t o r W o r k f l o w   # Y o u T u b e S h o r t s   # V i d e o E d i t i n g " , 
+             " c t a " :   " R e a d   t h e   b r e a k d o w n " , 
+             " u t m _ l i n k " :   " h t t p s : / / w w w . i n c u b r i x . c o m / ? u t m _ s o u r c e = s o c i a l _ e n g i n e & u t m _ m e d i u m = o r g a n i c _ s o c i a l & u t m _ c a m p a i g n = o p t i o n 2 _ m i l e s t o n e 1 & u t m _ c o n t e n t = y o u t u b e _ s h o r t s _ s h o r t _ v i d e o _ a s s e t - 0 1 0 " , 
+             " f i n a l _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ f i l e _ u r l " :   " " , 
+             " s o u r c e _ i n p u t " :   " i n p u t s \ \ s a m p l e _ l o n g _ i n p u t . m d " , 
+             " t o o l s _ u s e d " :   " I n c u B r i x   O p t i o n   2   C o n t e n t   E n g i n e   ( M i l e s t o n e   1   t e m p l a t e   g e n e r a t o r ) " , 
+             " r i g h t s _ c h e c k e d " :   " P e n d i n g " , 
+             " a i _ l a b e l _ n e e d e d " :   " R e v i e w   R e q u i r e d " , 
+             " s c h e d u l e d _ d a t e " :   " 2 0 2 6 - 1 1 - 2 8 " , 
+             " t e s t _ p u b l i s h e d _ u r l " :   " " , 
+             " i m p r e s s i o n s _ o r _ v i e w s " :   " " , 
+             " e n g a g e m e n t _ r a t e " :   " " , 
+             " c l i c k s " :   " " , 
+             " s t a t u s " :   " N e e d s   R e v i e w " , 
+             " n o t e s " :   " G e n e r a t e d   f r o m   s e c t i o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s ' .   C l a i m   s t a t u s :   u n v e r i f i e d _ s o u r c e _ m a t e r i a l   ( r e q u i r e s   m a n u a l   p r o d u c t   v e r i f i c a t i o n ,   m e d i a / s o u r c e   f i l e ,   a n d   r i g h t s   c h e c k   b e f o r e   R e a d y ) . " , 
+             " d u p l i c a t e _ c h e c k " :   " " , 
+             " c o m p l e t e n e s s _ c h e c k " :   " " , 
+             " c o n t e n t _ f i n g e r p r i n t " :   " 2 4 3 2 8 b 3 3 3 3 e d f 8 3 a " , 
+             " c l a i m _ v e r i f i c a t i o n _ s t a t u s " :   " u n v e r i f i e d _ s o u r c e _ m a t e r i a l " , 
+             " v a l i d a t i o n _ i s s u e s " :   [ 
+                 " U n v e r i f i e d   s o u r c e   c l a i m s   r e q u i r e   m a n u a l   v e r i f i c a t i o n   b e f o r e   ' R e a d y ' " , 
+                 " R i g h t s   c h e c k   n o t   y e t   v e r i f i e d " , 
+                 " A I   l a b e l   d e c i s i o n   n o t   e x p l i c i t l y   s e t " , 
+                 " M i s s i n g   f i n a l _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " , 
+                 " M i s s i n g   s o u r c e _ f i l e _ u r l / p a t h   f o r   r e a d i n e s s " 
+             ] 
+         } 
+     ] 
+ } 
+ 
+ 
+ 
+ [ 5 ]   C A L E N D A R   C S V 
+ 
+ C a l e n d a r   r o w   c o u n t :   1 0 
+ 
+ C a l e n d a r   c o l u m n s : 
+ 
+ a i _ l a b e l _ n e e d e d 
+ 
+ a s s e t _ i d 
+ 
+ c a p t i o n 
+ 
+ c l i c k s 
+ 
+ c o m p l e t e n e s s _ c h e c k 
+ 
+ c o n t e n t _ p i l l a r 
+ 
+ c t a 
+ 
+ d u p l i c a t e _ c h e c k 
+ 
+ e n g a g e m e n t _ r a t e 
+ 
+ f i n a l _ f i l e _ u r l 
+ 
+ f o r m a t 
+ 
+ h o o k 
+ 
+ i m p r e s s i o n s _ o r _ v i e w s 
+ 
+ n o t e s 
+ 
+ p l a t f o r m 
+ 
+ r i g h t s _ c h e c k e d 
+ 
+ s c h e d u l e d _ d a t e 
+ 
+ s o u r c e _ f i l e _ u r l 
+ 
+ s o u r c e _ i n p u t 
+ 
+ s t a t u s 
+ 
+ t e s t _ p u b l i s h e d _ u r l 
+ 
+ t o o l s _ u s e d 
+ 
+ u t m _ l i n k 
+ 
+ 
+ C a l e n d a r   p r e v i e w : 
+ 
+ 
+ 
+ a s s e t _ i d     p l a t f o r m               f o r m a t             c o n t e n t _ p i l l a r                             h o o k                                                                                                                                                                                                                                                           c a p t i o n                                                                                                                                                                                                       
+ 
+ - - - - - - - -     - - - - - - - -               - - - - - -             - - - - - - - - - - - - - -                             - - - -                                                                                                                                                                                                                                                           - - - - - - -                                                                                                                                                                                                       
+ 
+ A S S E T - 0 0 1   L i n k e d I n               C a r o u s e l         C r e a t o r   W o r k f l o w   S y s t e m s         S l i d e   1 :   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '      p r a c t i c a l   n o t e s   f o r   p o d c a s t e r s ,   Y o u T u b e r s ,   a n d   c o n t e n t   l e a d s                               C a r o u s e l   s t r u c t u r e   ( S l i d e s   1 - 5 ) :   F r a m e   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   a r o u n d   r e p e a t a b l e   s t e . . . 
+ 
+ A S S E T - 0 0 2   L i n k e d I n               G r a p h i c           R e p u r p o s i n g   &   D i s t r i b u t i o n     V i s u a l   s u m m a r y :   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t '   k e y   t a k e a w a y   f o r   s m a l l   c o n t e n t   t e a m s   ( v 1 )                                                                                   S i n g l e - g r a p h i c   l a y o u t   f o r   L i n k e d I n   f o c u s i n g   o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t ' :   A   s t r o n g   o p e n i n g   l i n e   o r . . . 
+ 
+ A S S E T - 0 0 3   Y o u T u b e   S h o r t s   S h o r t   v i d e o   A u d i e n c e   R e t e n t i o n   &   H o o k s     [ 0 - 2 s   S p o k e n   H o o k ]   W h y   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s '   s l o w s   d o w n   c r e a t o r   t e a m s   ( a n d   h o w   t o   s t r u c t u r e   a   4 5 s   c l i p )   S c r i p t   b e a t s   ( < = 6 0 s ) :   1 )   H o o k   o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' .   2 )   S h o w   k e y   t a k e a w a y   f . . . 
+ 
+ A S S E T - 0 0 4   I n s t a g r a m             S h o r t   v i d e o   P r o d u c t i o n   Q u a l i t y   &   R i g h t s   [ 0 - 2 s   V i s u a l   H o o k ]   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '      o n e   q u i c k   w o r k f l o w   s h i f t   f o r   s m a l l   c o n t e n t   t e a m s                                   R e e l   o u t l i n e   ( < = 6 0 s ) :   V i s u a l   c u e   o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   +   s o u r c e   n o t e :   P o d c a s t e r . . . 
+ 
+ A S S E T - 0 0 5   I n s t a g r a m             C a r o u s e l         G r o w t h   &   S i g n - U p   C o n v e r s i o n   Q u i c k   n o t e   o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t '   f o r   c r e a t o r s   &   e d i t o r s                                                                                                                             C o n c i s e   I n s t a g r a m   p o s t   o n   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t ' :   A   s t r o n g   o p e n i n g   l i n e   o r   f i r s t   t w o   s e c o n d s   f r . . . 
+ 
+ A S S E T - 0 0 6   I n s t a g r a m             G r a p h i c           C r e a t o r   W o r k f l o w   S y s t e m s         V i s u a l   s u m m a r y :   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s '   k e y   t a k e a w a y   f o r   s m a l l   c o n t e n t   t e a m s   ( v 1 )                                                   S i n g l e - g r a p h i c   l a y o u t   f o r   I n s t a g r a m   f o c u s i n g   o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' :   O n l y   s t . . . 
+ 
+ A S S E T - 0 0 7   X                             G r a p h i c           R e p u r p o s i n g   &   D i s t r i b u t i o n     V i s u a l   s u m m a r y :   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   k e y   t a k e a w a y   f o r   s m a l l   c o n t e n t   t e a m s   ( v 1 )                                                           S i n g l e - g r a p h i c   l a y o u t   f o r   X   f o c u s i n g   o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s ' :   P o d c a s t e r s ,   Y o u T u b e . . . 
+ 
+ A S S E T - 0 0 8   L i n k e d I n               C a r o u s e l         A u d i e n c e   R e t e n t i o n   &   H o o k s     S l i d e   1 :   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t '      p r a c t i c a l   n o t e s   f o r   p o d c a s t e r s ,   Y o u T u b e r s ,   a n d   c o n t e n t   l e a d s                                                       C a r o u s e l   s t r u c t u r e   ( S l i d e s   1 - 5 ) :   F r a m e   ' O p e n i n g   H o o k s   a n d   F o r m a t   F i t '   a r o u n d   r e p e a t a b l e   s t e p s   f r o m   s o u r . . . 
+ 
+ A S S E T - 0 0 9   L i n k e d I n               G r a p h i c           P r o d u c t i o n   Q u a l i t y   &   R i g h t s   V i s u a l   s u m m a r y :   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s '   k e y   t a k e a w a y   f o r   s m a l l   c o n t e n t   t e a m s   ( v 2 )                                                   S i n g l e - g r a p h i c   l a y o u t   f o r   L i n k e d I n   f o c u s i n g   o n   ' V e r i f i c a t i o n ,   R i g h t s ,   a n d   R e s p o n s i b l e   C l a i m s ' :   O n l y   s t a . . . 
+ 
+ A S S E T - 0 1 0   Y o u T u b e   S h o r t s   S h o r t   v i d e o   G r o w t h   &   S i g n - U p   C o n v e r s i o n   [ 0 - 2 s   S p o k e n   H o o k ]   W h y   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s '   s l o w s   d o w n   c r e a t o r   t e a m s   ( a n d   h o w   t o   s t r u c t u r e   a   4 5 s   c l i p )           S c r i p t   b e a t s   ( < = 6 0 s ) :   1 )   H o o k   o n   ' E p i s o d e   &   A r t i c l e   B r e a k d o w n   f o r   C r e a t o r s ' .   2 )   S h o w   k e y   t a k e a w a y   f r o m   . . . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [ 6 ]   E N G I N E   L O G 
+ 
+ 2 0 2 6 - 1 1 - 2 2   1 2 : 1 7 : 2 9 , 3 5 4   |   I N F O   |   S t a r t i n g   I n c u B r i x   e n g i n e   r u n   ( m o d e = n o r m a l ,   i n p u t = i n p u t s \ s a m p l e _ l o n g _ i n p u t . m d ) 
+ 
+ 2 0 2 6 - 1 1 - 2 2   1 2 : 1 7 : 2 9 , 3 9 1   |   I N F O   |   R u n   c o m p l e t e :   p r o d u c e d = 1 0 ,   d r a f t = 0 ,   n e e d s _ r e v i e w = 1 0 ,   d u p e s _ r e m o v e d = 0 ,   t o t a l _ i n _ c a l e n d a r = 1 0 ,   r u n t i m e _ m i n = 0 . 0 0 0 6 
+ 
+ 
+ [ 7 ]   G E N E R A T E D   A S S E T   D R A F T S 
+ 
+ 
+ 
+ F u l l N a m e                                                                                                                                                                                                       L e n g t h   L a s t W r i t e T i m e             
+ 
+ - - - - - - - -                                                                                                                                                                                                       - - - - - -   - - - - - - - - - - - - -             
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 1 _ d r a f t . m d       1 2 7 6   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 2 _ d r a f t . m d       1 1 5 1   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 3 _ d r a f t . m d       1 3 0 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 4 _ d r a f t . m d       1 2 4 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 5 _ d r a f t . m d       1 1 3 6   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 6 _ d r a f t . m d       1 2 0 2   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 7 _ d r a f t . m d       1 1 7 0   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 8 _ d r a f t . m d       1 2 3 8   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 0 9 _ d r a f t . m d       1 2 0 2   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ a s s e t s \ A S S E T - 0 1 0 _ d r a f t . m d       1 2 9 1   2 2 - 1 1 - 2 0 2 6   1 2 : 1 7 : 2 9 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ A s s e t   c o u n t :   1 0 
+ 
+ 
+ [ 8 ]   J S O N   V A L I D A T I O N 
+ 
+ [ V A L I D   J S O N ]   C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ e n g i n e _ d e m o _ c o n f i g . j s o n 
+ 
+ [ V A L I D   J S O N ]   C : \ U s e r s \ c h p a r \ D o c u m e n t s \ I n c u B r i x _ A s s e s s m e n t \ r e v i e w _ p a c k a g e \ e v i d e n c e \ e n g i n e _ d e m o \ e n g i n e _ s t a t e . j s o n 
+ 
+ 
+ [ 9 ]   P A C K A G E   V S   O U T P U T   F I L E   C O M P A R I S O N 
+ 
+ 
+ F i l e s   i n   p a c k a g e   b u t   n o t   o u t p u t : 
+ 
+ 
+ F i l e s   i n   o u t p u t   b u t   n o t   p a c k a g e : 
+ 
+ 
+ = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+ 
+ E N D   O F   E N G I N E   D E M O   A U D I T 
+ 
+ 

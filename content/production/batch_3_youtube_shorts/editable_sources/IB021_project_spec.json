@@ -1,0 +1,49 @@
+{
+  "asset_id": "IB021",
+  "platform": "YouTube Shorts",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 26,
+  "max_duration_seconds": 60,
+  "status": "Draft",
+  "verification_notes": "[VERIFY BEFORE PUBLICATION]: Confirm workflow steps against observed product behavior; no fabricated metrics.",
+  "scenes": [
+    {
+      "time": "00:00-00:08",
+      "dur": 8,
+      "headline": "Map topics before cutting Shorts",
+      "body": "Random clip cuts lose context fast.",
+      "points": [
+        "Spot standalone ideas first",
+        "Keep context clear on mobile",
+        "Avoid abrupt mid-thought cuts"
+      ],
+      "vo": "Why do long YouTube videos need a topic map before you cut Shorts?"
+    },
+    {
+      "time": "00:08-00:18",
+      "dur": 10,
+      "headline": "Group moments by viewer intent",
+      "body": "Each Short solves one clear idea.",
+      "points": [
+        "Define one takeaway per clip",
+        "Pair with a direct opening line",
+        "Check pacing under 60 seconds"
+      ],
+      "vo": "Group moments by viewer intent so each Short delivers one clear takeaway in under a minute."
+    },
+    {
+      "time": "00:18-00:26",
+      "dur": 8,
+      "headline": "Verify accuracy before posting",
+      "body": "[VERIFY BEFORE PUBLICATION]",
+      "points": [
+        "No invented stats or hype",
+        "Check rights & disclosures",
+        "Subscribe for more Shorts"
+      ],
+      "vo": "Verify claims and rights before publishing, and subscribe for more practical Shorts tips.",
+      "cta": "Subscribe for more Shorts"
+    }
+  ]
+}

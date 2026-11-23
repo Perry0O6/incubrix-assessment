@@ -34,3 +34,28 @@ incubrix_milestone*.zip
 # Temporary files
 *.tmp
 *.temp
+
+# IDE and editor configuration
+.vscode/
+
+# Runtime logs
+logs/
+*.log
+
+# Validator backups
+*.validator_backup
+
+# Temporary audit files
+*_audit_*.txt
+*_structure_audit_*.txt
+*_review_*.txt
+
+# Workbook backups
+*BACKUP*.xlsx
+*BACKUP*.xlsm
+
+# Review archives
+workbook_review.zip
+
+# AutoHotkey demo helper
+recording_demo.ahk

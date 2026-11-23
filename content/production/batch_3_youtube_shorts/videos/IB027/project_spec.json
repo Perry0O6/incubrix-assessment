@@ -1,0 +1,49 @@
+{
+  "asset_id": "IB027",
+  "platform": "YouTube Shorts",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 32,
+  "max_duration_seconds": 60,
+  "status": "Draft",
+  "verification_notes": "[REQUIRES REAL INCUBRIX SCREEN RECORDING] for live UI; [VERIFY BEFORE PUBLICATION] for workflow claims.",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "Avoid duplicate calendar clutter",
+      "body": "[REQUIRES REAL INCUBRIX SCREEN RECORDING]",
+      "points": [
+        "Repeated runs shouldn't double-post",
+        "Preserve existing records safely",
+        "Track what was already seen"
+      ],
+      "vo": "Why does deduplication matter when you refresh content from new inputs?"
+    },
+    {
+      "time": "00:10-00:22",
+      "dur": 12,
+      "headline": "Add new items without losing history",
+      "body": "[VERIFY BEFORE PUBLICATION]",
+      "points": [
+        "Keep prior items intact",
+        "Append genuinely new drafts",
+        "Verify exports cleanly"
+      ],
+      "vo": "A safe refresh adds genuinely new items while keeping your existing records intact."
+    },
+    {
+      "time": "00:22-00:32",
+      "dur": 10,
+      "headline": "Clean data keeps teams moving",
+      "body": "Fewer duplicates, less cleanup.",
+      "points": [
+        "Clearer calendar tracking",
+        "Honest status reporting",
+        "Explore IncuBrix"
+      ],
+      "vo": "Fewer duplicates means less cleanup\u2014explore IncuBrix to see the workflow.",
+      "cta": "Explore IncuBrix"
+    }
+  ]
+}

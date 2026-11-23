@@ -1,7 +1,8 @@
-"""Asset validation and readiness gatekeeping for the IncuBrix Option 2 engine."""
+﻿"""Asset validation and readiness gatekeeping for the IncuBrix Option 2 engine."""
 
 from __future__ import annotations
 
+from pathlib import Path
 import re
 from typing import Any
 from urllib.parse import urlparse
@@ -15,15 +16,28 @@ FORBIDDEN_FABRICATION_PATTERNS = [
 ]
 
 
-def _is_valid_url_or_path(value: str) -> bool:
+def _is_valid_url(value: str) -> bool:
     cleaned = value.strip()
     if not cleaned:
         return False
+
     parsed = urlparse(cleaned)
-    if parsed.scheme in {"http", "https"} and bool(parsed.netloc):
+    return parsed.scheme in {"http", "https"} and bool(parsed.netloc)
+
+
+def _is_valid_evidence_url_or_path(value: str) -> bool:
+    cleaned = value.strip()
+    if not cleaned:
+        return False
+
+    if _is_valid_url(cleaned):
         return True
-    # Allow relative or local file paths without spaces or invalid characters
-    return len(cleaned) >= 3 and not cleaned.startswith("invalid://")
+
+    # Local evidence must point to an existing file.
+    try:
+        return Path(cleaned).is_file()
+    except (OSError, ValueError):
+        return False
 
 
 def validate_asset(record: AssetRecord, config: dict[str, Any]) -> tuple[str, list[str]]:
@@ -77,7 +91,7 @@ def validate_asset(record: AssetRecord, config: dict[str, Any]) -> tuple[str, li
             issues.append(f"Too many hashtags ({len(hashtags)} > {max_tags}) for {record.platform}")
 
     # 4. UTM tracking link validation
-    if record.utm_link and not _is_valid_url_or_path(record.utm_link):
+    if record.utm_link and not _is_valid_url(record.utm_link):
         issues.append(f"Invalid UTM link: {record.utm_link}")
     elif record.utm_link and "utm_" not in record.utm_link:
         issues.append("UTM link missing utm_* query parameters")
@@ -102,8 +116,8 @@ def validate_asset(record: AssetRecord, config: dict[str, Any]) -> tuple[str, li
         issues.append("AI label decision not explicitly set")
 
     # 7. Final file & editable source evidence required for 'Ready'
-    has_final_file = _is_valid_url_or_path(record.final_file_url)
-    has_source_file = _is_valid_url_or_path(record.source_file_url)
+    has_final_file = _is_valid_evidence_url_or_path(record.final_file_url)
+    has_source_file = _is_valid_evidence_url_or_path(record.source_file_url)
     if not has_final_file:
         issues.append("Missing final_file_url/path for readiness")
     if not has_source_file:
@@ -138,3 +152,4 @@ def validate_asset(record: AssetRecord, config: dict[str, Any]) -> tuple[str, li
         return "Needs Review", issues
 
     return "Draft", issues
+

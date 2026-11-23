@@ -1,0 +1,46 @@
+{
+  "asset_id": "IB012",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_sec": 32,
+  "status": "Draft",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "One recording, multiple angles",
+      "body": "Plan angles before cutting clips.",
+      "bullets": [
+        "List distinct ideas in source",
+        "Avoid repeating one point",
+        "Map format fit early"
+      ],
+      "vo": "One recording can spark multiple angles if you plan before you start cutting."
+    },
+    {
+      "time": "00:10-00:22",
+      "dur": 12,
+      "headline": "Shape each angle for Instagram",
+      "body": "[VERIFY BEFORE PUBLICATION] [REQUIRES REAL INCUBRIX SCREEN RECORDING]",
+      "bullets": [
+        "Short Reel for quick takeaways",
+        "Carousel for step sequences",
+        "Graphic for standalone points"
+      ],
+      "vo": "Shape each angle for how people actually watch and save content on Instagram."
+    },
+    {
+      "time": "00:22-00:32",
+      "dur": 10,
+      "headline": "Pass along to your creator circle",
+      "body": "Keep claims honest and clear.",
+      "bullets": [
+        "No invented stats or hype",
+        "Clear CTA at the end",
+        "Share with a creator"
+      ],
+      "vo": "Keep every claim grounded and accurate, and share with a creator building a steady workflow.",
+      "cta": "Share with a creator"
+    }
+  ]
+}

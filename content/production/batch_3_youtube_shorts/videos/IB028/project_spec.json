@@ -1,0 +1,49 @@
+{
+  "asset_id": "IB028",
+  "platform": "YouTube Shorts",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 32,
+  "max_duration_seconds": 60,
+  "status": "Draft",
+  "verification_notes": "[VERIFY BEFORE PUBLICATION]: Strategy guidance only; no fabricated conversion claims.",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "End with one clear next step",
+      "body": "Don't leave viewers at a dead end.",
+      "points": [
+        "Match CTA to the video topic",
+        "Keep the ask simple & natural",
+        "Use tracked links when relevant"
+      ],
+      "vo": "Why pair every Short with a clear next step instead of ending at a dead end?"
+    },
+    {
+      "time": "00:10-00:22",
+      "dur": 12,
+      "headline": "Connect value to a natural action",
+      "body": "[VERIFY BEFORE PUBLICATION]",
+      "points": [
+        "Deliver helpful value first",
+        "Avoid pushy sales language",
+        "Keep attribution organized"
+      ],
+      "vo": "When a Short teaches something practical, a natural next step feels helpful rather than pushy."
+    },
+    {
+      "time": "00:22-00:32",
+      "dur": 10,
+      "headline": "Test one focused CTA at a time",
+      "body": "Clarity beats clutter.",
+      "points": [
+        "One primary action per clip",
+        "Check link accuracy",
+        "Try this on your next Short"
+      ],
+      "vo": "Try this on your next Short and keep your closing action focused.",
+      "cta": "Try this on your next Short"
+    }
+  ]
+}

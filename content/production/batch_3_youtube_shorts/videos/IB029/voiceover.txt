@@ -1,0 +1,6 @@
+# IB029 Voiceover Script
+Duration: 32s
+
+[00:00-00:10] Scene 1: What happens when a file write or export fails halfway through a run?
+[00:10-00:22] Scene 2: Safe rollback restores prior state and removes incomplete files without hiding errors.
+[00:22-00:32] Scene 3: Follow for workflow breakdowns focused on practical reliability.

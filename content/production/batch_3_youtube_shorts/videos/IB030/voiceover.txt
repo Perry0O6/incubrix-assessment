@@ -1,0 +1,6 @@
+# IB030 Voiceover Script
+Duration: 32s
+
+[00:00-00:10] Scene 1: Why does honest reporting beat inflated numbers every single time?
+[00:10-00:22] Scene 2: When every claim ties to real evidence and open items stay clearly marked, trust holds up.
+[00:22-00:32] Scene 3: Learn more about IncuBrix and how we approach grounded content workflows.

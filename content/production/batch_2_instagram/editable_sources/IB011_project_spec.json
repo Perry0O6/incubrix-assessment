@@ -1,0 +1,46 @@
+{
+  "asset_id": "IB011",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_sec": 28,
+  "status": "Draft",
+  "scenes": [
+    {
+      "time": "00:00-00:08",
+      "dur": 8,
+      "headline": "Why raw clips lose mobile viewers",
+      "body": "Opening hook sets relevance in seconds.",
+      "bullets": [
+        "Name the viewer problem early",
+        "Avoid slow warm-up intros",
+        "Keep first-frame text bold"
+      ],
+      "vo": "Why do so many repurposed video clips get scrolled past in the first two seconds?"
+    },
+    {
+      "time": "00:08-00:18",
+      "dur": 10,
+      "headline": "Pair spoken hook with visual cue",
+      "body": "Align voice and on-screen text.",
+      "bullets": [
+        "Match spoken line to card",
+        "Use clean 9:16 safe margins",
+        "Cut every 3-4 seconds"
+      ],
+      "vo": "Pair a clear spoken opening with a concise visual anchor on screen so mobile viewers stay oriented."
+    },
+    {
+      "time": "00:18-00:28",
+      "dur": 10,
+      "headline": "Check claims & rights before posting",
+      "body": "[VERIFY BEFORE PUBLICATION] [REQUIRES REAL INCUBRIX SCREEN RECORDING]",
+      "bullets": [
+        "Confirm factual accuracy",
+        "Verify audio & clip rights",
+        "Add Save this for later CTA"
+      ],
+      "vo": "Before you publish, verify claims and rights, then guide viewers with a clear next step.",
+      "cta": "Save this for later"
+    }
+  ]
+}

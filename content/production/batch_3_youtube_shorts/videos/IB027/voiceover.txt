@@ -1,0 +1,6 @@
+# IB027 Voiceover Script
+Duration: 32s
+
+[00:00-00:10] Scene 1: Why does deduplication matter when you refresh content from new inputs?
+[00:10-00:22] Scene 2: A safe refresh adds genuinely new items while keeping your existing records intact.
+[00:22-00:32] Scene 3: Fewer duplicates means less cleanup—explore IncuBrix to see the workflow.

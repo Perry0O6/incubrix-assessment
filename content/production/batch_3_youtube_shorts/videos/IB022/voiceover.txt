@@ -1,0 +1,6 @@
+# IB022 Voiceover Script
+Duration: 30s
+
+[00:00-00:10] Scene 1: How does a single source input become structured drafts without starting from a blank page every time?
+[00:10-00:20] Scene 2: Each draft gets a tailored hook, clear call to action, and unique tracking link.
+[00:20-00:30] Scene 3: Run quality checks before publishing, and try the workflow on your next project.

@@ -1,0 +1,9 @@
+# IB002 Voiceover Script
+Recommended delivery style: Calm, clear, practical narrator pace
+Total duration: 45s (max 45s)
+
+[00:00-00:09] Scene 1: Watch one long video become multiple short clips without guessing what works.
+[00:09-00:18] Scene 2: Start with a clear source recording and mark the moments that hold a standalone point.
+[00:18-00:27] Scene 3: Package each clip with a clear opening hook, caption, and tracked link for your audience.
+[00:27-00:36] Scene 4: Check every claim, media right, and disclosure flag before publishing.
+[00:36-00:45] Scene 5: Try IncuBrix to see how a structured workflow fits your team.

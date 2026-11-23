@@ -1,0 +1,46 @@
+{
+  "asset_id": "IB015",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_sec": 42,
+  "status": "Draft",
+  "scenes": [
+    {
+      "time": "00:00-00:12",
+      "dur": 12,
+      "headline": "Clarity beats exaggerated hype",
+      "body": "Audiences value honest framing.",
+      "bullets": [
+        "Skip inflated promises",
+        "Show real process steps",
+        "Respect viewer attention"
+      ],
+      "vo": "Why does honest, evidence-backed content build trust faster than big AI hype?"
+    },
+    {
+      "time": "00:12-00:28",
+      "dur": 16,
+      "headline": "Document what is actually verified",
+      "body": "[VERIFY BEFORE PUBLICATION] [REQUIRES REAL INCUBRIX SCREEN RECORDING]",
+      "bullets": [
+        "Label unverified claims clearly",
+        "Never invent stats or quotes",
+        "Check rights & disclosures"
+      ],
+      "vo": "Document what you have actually verified, and flag anything that still needs checking."
+    },
+    {
+      "time": "00:28-00:42",
+      "dur": 14,
+      "headline": "Build trust step by step",
+      "body": "Practical workflows for real teams.",
+      "bullets": [
+        "Repeatable weekly habits",
+        "Transparent standards",
+        "Explore IncuBrix"
+      ],
+      "vo": "Build trust step by step with practical workflows\u2014and explore IncuBrix to learn more.",
+      "cta": "Explore IncuBrix"
+    }
+  ]
+}

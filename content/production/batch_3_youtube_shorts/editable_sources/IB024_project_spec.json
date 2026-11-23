@@ -1,0 +1,49 @@
+{
+  "asset_id": "IB024",
+  "platform": "YouTube Shorts",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 32,
+  "max_duration_seconds": 60,
+  "status": "Draft",
+  "verification_notes": "[VERIFY BEFORE PUBLICATION]: Practical workflow observation; zero invented time-saving claims.",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "Missing checklists cause rework",
+      "body": "Catching errors late costs energy.",
+      "points": [
+        "Forgotten links or CTAs",
+        "Unchecked rights or labels",
+        "Repeated back-and-forth edits"
+      ],
+      "vo": "Why do small creator teams burn out when every post relies on memory instead of a checklist?"
+    },
+    {
+      "time": "00:10-00:22",
+      "dur": 12,
+      "headline": "Put clear checks before export",
+      "body": "[VERIFY BEFORE PUBLICATION]",
+      "points": [
+        "Verify required fields first",
+        "Check claim & rights status",
+        "Keep export format consistent"
+      ],
+      "vo": "A simple pre-export check catches missing links, rights gaps, and unverified claims early."
+    },
+    {
+      "time": "00:22-00:32",
+      "dur": 10,
+      "headline": "Align with your editing partner",
+      "body": "Shared standards save stress.",
+      "points": [
+        "Clear handoff notes",
+        "No silent failures",
+        "Share with your editor"
+      ],
+      "vo": "Share this with your editor so everyone checks the same essentials before shipping.",
+      "cta": "Share with your editor"
+    }
+  ]
+}

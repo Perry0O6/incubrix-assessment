@@ -1,0 +1,49 @@
+{
+  "asset_id": "IB025",
+  "platform": "YouTube Shorts",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 32,
+  "max_duration_seconds": 60,
+  "status": "Draft",
+  "verification_notes": "[VERIFY BEFORE PUBLICATION]: Editorial principle; no fake testimonials or customer outcomes.",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "Drafts are starting points",
+      "body": "Never treat a raw draft as final.",
+      "points": [
+        "Drafts speed up first structure",
+        "Humans own accuracy & tone",
+        "No shortcuts on truth"
+      ],
+      "vo": "What happens when you stop pretending every draft is finished the moment it is generated?"
+    },
+    {
+      "time": "00:10-00:22",
+      "dur": 12,
+      "headline": "Audit facts and voice together",
+      "body": "[VERIFY BEFORE PUBLICATION]",
+      "points": [
+        "Check every product claim",
+        "Confirm rights & disclosures",
+        "Keep audience trust intact"
+      ],
+      "vo": "You review accuracy, voice, and rights carefully so viewers get honest, useful content."
+    },
+    {
+      "time": "00:22-00:32",
+      "dur": 10,
+      "headline": "What is your non-negotiable rule?",
+      "body": "Join the creator conversation.",
+      "points": [
+        "Share what you check first",
+        "Keep standards practical",
+        "Comment your rule below"
+      ],
+      "vo": "What is your non-negotiable check before publishing? Comment your rule below.",
+      "cta": "Comment your rule below"
+    }
+  ]
+}

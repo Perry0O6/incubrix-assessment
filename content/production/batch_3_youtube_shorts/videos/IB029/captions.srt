@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:10,000
+What happens when a file write or export fails halfway through a run?
+
+2
+00:00:10,000 --> 00:00:22,000
+Safe rollback restores prior state and removes incomplete files without hiding errors.
+
+3
+00:00:22,000 --> 00:00:32,000
+Follow for workflow breakdowns focused on practical reliability.
+

@@ -1,0 +1,49 @@
+{
+  "asset_id": "IB026",
+  "platform": "YouTube Shorts",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 32,
+  "max_duration_seconds": 60,
+  "status": "Draft",
+  "verification_notes": "[VERIFY BEFORE PUBLICATION]: Layout and mobile readability guidance; no fabricated metrics.",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "Design Shorts for small screens",
+      "body": "Most viewers watch on phones.",
+      "points": [
+        "Keep generous outer margins",
+        "Avoid cramped text walls",
+        "Use high contrast colors"
+      ],
+      "vo": "How do you keep vertical Shorts readable when most viewers watch on small phone screens?"
+    },
+    {
+      "time": "00:10-00:22",
+      "dur": 12,
+      "headline": "Leave room for Shorts UI",
+      "body": "Safe zones prevent clipping.",
+      "points": [
+        "Keep key text centered & clear",
+        "Short caption lines read faster",
+        "Check readability on mobile"
+      ],
+      "vo": "Leave clean safe margins so key text and captions stay legible without crowding the frame."
+    },
+    {
+      "time": "00:22-00:32",
+      "dur": 10,
+      "headline": "Keep visual layouts consistent",
+      "body": "[VERIFY BEFORE PUBLICATION]",
+      "points": [
+        "Consistent type & palette",
+        "Clear visual hierarchy",
+        "Bookmark this layout tip"
+      ],
+      "vo": "Bookmark this layout tip for your next vertical Short export.",
+      "cta": "Bookmark this layout tip"
+    }
+  ]
+}

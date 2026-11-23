@@ -1,0 +1,57 @@
+﻿{
+    "video_id":  "IB002",
+    "title":  "One Video -\u003e Multiple Content Assets",
+    "version":  "v2",
+    "aspect_ratio":  "9:16",
+    "resolution":  "1080x1920",
+    "duration_seconds":  45,
+    "max_duration_seconds":  45,
+    "status":  "DRAFT",
+    "scenes":  [
+                   {
+                       "time":  "00:00-00:09",
+                       "duration_sec":  9,
+                       "headline":  "One video can become an entire week of content",
+                       "card_title":  "Long-Form Source Video",
+                       "card_sub":  "Start with one structured source recording",
+                       "voiceover":  "Watch one long video become multiple short clips without guessing what works.",
+                       "transition":  "Clean cut"
+                   },
+                   {
+                       "time":  "00:09-00:18",
+                       "duration_sec":  9,
+                       "headline":  "Split the timeline into distinct moments",
+                       "card_title":  "Clip 01 - Clip 04 Moments",
+                       "card_sub":  "Mark standalone takeaways along the timeline",
+                       "voiceover":  "Start with a clear source recording and mark the moments that hold a standalone point.",
+                       "transition":  "Timeline split"
+                   },
+                   {
+                       "time":  "00:18-00:27",
+                       "duration_sec":  9,
+                       "headline":  "Shape clips into platform-native formats",
+                       "card_title":  "Short Clip, Carousel, Graphic \u0026 Post",
+                       "card_sub":  "Match each takeaway to its format",
+                       "voiceover":  "Package each clip with a clear opening hook, caption, and tracked link for your audience.",
+                       "transition":  "Card transition"
+                   },
+                   {
+                       "time":  "00:27-00:36",
+                       "duration_sec":  9,
+                       "headline":  "Review claims, rights, and disclosures",
+                       "card_title":  "Claims, Rights \u0026 AI Label Check",
+                       "card_sub":  "Review before publishing",
+                       "voiceover":  "Check every claim, media right, and disclosure flag before publishing.",
+                       "transition":  "Slide"
+                   },
+                   {
+                       "time":  "00:36-00:45",
+                       "duration_sec":  9,
+                       "headline":  "Try IncuBrix",
+                       "card_title":  "Try IncuBrix",
+                       "card_sub":  "See the structured workflow",
+                       "voiceover":  "Try IncuBrix to see how a structured workflow fits your team.",
+                       "transition":  "End card"
+                   }
+               ]
+}

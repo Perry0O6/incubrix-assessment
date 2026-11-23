@@ -1,0 +1,49 @@
+{
+  "asset_id": "IB022",
+  "platform": "YouTube Shorts",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 30,
+  "max_duration_seconds": 60,
+  "status": "Draft",
+  "verification_notes": "[REQUIRES REAL INCUBRIX SCREEN RECORDING] for any actual product UI capture; [VERIFY BEFORE PUBLICATION] for workflow claims.",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "One input -> structured drafts",
+      "body": "[REQUIRES REAL INCUBRIX SCREEN RECORDING]",
+      "points": [
+        "Start from one source file",
+        "Extract usable topic sections",
+        "Keep source links traceable"
+      ],
+      "vo": "How does a single source input become structured drafts without starting from a blank page every time?"
+    },
+    {
+      "time": "00:10-00:20",
+      "dur": 10,
+      "headline": "Tailor hooks and tracking links",
+      "body": "[VERIFY BEFORE PUBLICATION]",
+      "points": [
+        "Match format to platform rules",
+        "Add hook, caption & CTA",
+        "Attach unique UTM tracking"
+      ],
+      "vo": "Each draft gets a tailored hook, clear call to action, and unique tracking link."
+    },
+    {
+      "time": "00:20-00:30",
+      "dur": 10,
+      "headline": "Review before marking ready",
+      "body": "Quality checks protect trust.",
+      "points": [
+        "Flag unverified claims early",
+        "Confirm rights & labels",
+        "Try the workflow"
+      ],
+      "vo": "Run quality checks before publishing, and try the workflow on your next project.",
+      "cta": "Try the workflow"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#F8FAFC"/>
+  <rect x="76" y="76" width="12" height="28" rx="4" fill="#2563EB"/>
+  <text x="102" y="98" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="22" font-weight="700" fill="#2563EB">SOCIAL PROOF &amp; COMMUNITY</text>
+  <text x="1004" y="98" text-anchor="end" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="20" font-weight="600" fill="#64748B">00:12-00:28</text>
+  <text x="76" y="196" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="48" font-weight="700" fill="#0F172A">Document what is actually verified</text>
+  <rect x="76" y="280" width="928" height="1400" rx="26" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="76" y="280" width="12" height="1400" rx="6" fill="#0D9488"/>
+  <text x="124" y="356" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="30" font-weight="500" fill="#334155">[VERIFY BEFORE PUBLICATION] [REQUIRES REAL INCUBRIX SCREEN</text>
+  <line x1="76" y1="1814" x2="1004" y2="1814" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="86" cy="1842" r="7" fill="#2563EB"/>
+  <text x="104" y="1850" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="24" font-weight="700" fill="#0F172A">IncuBrix</text>
+  <text x="1004" y="1849" text-anchor="end" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="20" font-weight="500" fill="#64748B">IB015 Scene 2 - DRAFT</text>
+</svg>

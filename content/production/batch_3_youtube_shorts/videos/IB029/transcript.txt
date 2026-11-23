@@ -1,0 +1,3 @@
+[00:00:00 - 00:00:10] What happens when a file write or export fails halfway through a run?
+[00:00:10 - 00:00:22] Safe rollback restores prior state and removes incomplete files without hiding errors.
+[00:00:22 - 00:00:32] Follow for workflow breakdowns focused on practical reliability.

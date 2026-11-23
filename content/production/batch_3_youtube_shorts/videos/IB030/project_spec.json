@@ -1,0 +1,49 @@
+{
+  "asset_id": "IB030",
+  "platform": "YouTube Shorts",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 32,
+  "max_duration_seconds": 60,
+  "status": "Draft",
+  "verification_notes": "[VERIFY BEFORE PUBLICATION]: Integrity principle; zero fabricated stats, testimonials, or results.",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "dur": 10,
+      "headline": "Honest reporting builds trust",
+      "body": "Never guess or inflate results.",
+      "points": [
+        "Report real data or state gaps",
+        "Never invent metrics or quotes",
+        "Separate facts from ideas"
+      ],
+      "vo": "Why does honest reporting beat inflated numbers every single time?"
+    },
+    {
+      "time": "00:10-00:22",
+      "dur": 12,
+      "headline": "Tie claims to clear evidence",
+      "body": "[VERIFY BEFORE PUBLICATION]",
+      "points": [
+        "Link claims to real proof",
+        "Flag items needing verification",
+        "Keep Drafts honest until ready"
+      ],
+      "vo": "When every claim ties to real evidence and open items stay clearly marked, trust holds up."
+    },
+    {
+      "time": "00:22-00:32",
+      "dur": 10,
+      "headline": "Clarity is a long-term advantage",
+      "body": "Grounded workflows scale cleanly.",
+      "points": [
+        "Transparent limitations",
+        "Practical creator focus",
+        "Learn more about IncuBrix"
+      ],
+      "vo": "Learn more about IncuBrix and how we approach grounded content workflows.",
+      "cta": "Learn more about IncuBrix"
+    }
+  ]
+}

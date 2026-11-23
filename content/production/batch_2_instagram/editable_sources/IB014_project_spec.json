@@ -1,0 +1,46 @@
+{
+  "asset_id": "IB014",
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "duration_sec": 40,
+  "status": "Draft",
+  "scenes": [
+    {
+      "time": "00:00-00:12",
+      "dur": 12,
+      "headline": "From source input to drafts",
+      "body": "Structured steps, zero guesswork.",
+      "bullets": [
+        "Start with one source input",
+        "Extract clear topic sections",
+        "Generate format-fit drafts"
+      ],
+      "vo": "Here is how a structured path from source input to organized social drafts looks."
+    },
+    {
+      "time": "00:12-00:28",
+      "dur": 16,
+      "headline": "Validate before marking ready",
+      "body": "[REQUIRES REAL INCUBRIX SCREEN RECORDING] [VERIFY BEFORE PUBLICATION]",
+      "bullets": [
+        "Check required fields & UTM",
+        "Verify claims & rights status",
+        "Keep drafts honest"
+      ],
+      "vo": "Every draft goes through checks for links, rights, and verified claims before it is marked ready."
+    },
+    {
+      "time": "00:28-00:40",
+      "dur": 12,
+      "headline": "Test the workflow yourself",
+      "body": "Grounded in observed steps only.",
+      "bullets": [
+        "No fabricated metrics",
+        "Clear attribution tracking",
+        "Try the workflow"
+      ],
+      "vo": "Try the workflow and see how structured drafting fits your content calendar.",
+      "cta": "Try the workflow"
+    }
+  ]
+}

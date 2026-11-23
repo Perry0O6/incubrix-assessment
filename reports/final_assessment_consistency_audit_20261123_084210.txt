@@ -1,0 +1,574 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261123084210
+Username: LAPTOP-3HU2CF78\chpar
+RunAs User: LAPTOP-3HU2CF78\chpar
+Configuration Name: 
+Machine: LAPTOP-3HU2CF78 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\chpar\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 17640
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\chpar\Documents\IncuBrix_Assessment\reports\final_assessment_consistency_audit_20261123_084210.txt
+
+====================================================
+FINAL ASSESSMENT-WIDE CONSISTENCY AUDIT
+====================================================
+
+[1] PROJECT ROOT STRUCTURE
+
+Name                                       Mode   Length LastWriteTime
+----                                       ----   ------ -------------
+.git                                       d--h--        23-11-2026 08:17:40
+.kilo                                      d-----        21-11-2026 21:22:10
+.venv                                      d-----        21-11-2026 20:59:20
+.venv-1                                    d-----        21-11-2026 21:38:16
+.vscode                                    d-----        22-11-2026 00:51:42
+assessment                                 d-----        22-11-2026 10:00:03
+assets                                     d-----        21-11-2026 20:55:29
+config                                     d-----        21-11-2026 21:31:37
+content                                    d-----        22-11-2026 00:04:37
+docs                                       d-----        21-11-2026 20:55:29
+inputs                                     d-----        21-11-2026 21:31:37
+outputs                                    d-----        22-11-2026 12:16:50
+reports                                    d-----        23-11-2026 08:42:10
+research                                   d-----        22-11-2026 01:43:28
+review_package                             d-----        23-11-2026 08:35:13
+scripts                                    d-----        22-11-2026 00:58:05
+src                                        d-----        23-11-2026 01:03:28
+system_audit                               d-----        22-11-2026 20:40:55
+tests                                      d-----        21-11-2026 21:43:34
+.gitignore                                 -a---- 420    21-11-2026 22:52:33
+batch1_structure_audit_20261123_080136.txt -a---- 10638  23-11-2026 08:01:37
+engine_demo_audit_20261123_082404.txt      -a---- 73442  23-11-2026 08:24:07
+incubrix_milestone1_v4.zip                 -a---- 15692  21-11-2026 22:45:04
+project_audit_20261123_081739.txt          -a---- 655822 23-11-2026 08:17:40
+README.md                                  -a---- 3923   23-11-2026 01:01:44
+requirements.txt                           -a---- 36     22-11-2026 00:53:21
+review_package_audit_20261123_082340.txt   -a---- 103640 23-11-2026 08:23:42
+workbook_review.zip                        -a---- 38885  22-11-2026 01:02:08
+
+
+
+[2] REQUIRED PROJECT FOLDERS
+[PASS] src
+[PASS] scripts
+[PASS] config
+[PASS] inputs
+[PASS] outputs
+[PASS] content
+[PASS] reports
+[PASS] docs
+[PASS] assets
+[PASS] review_package
+[PASS] assessment
+[PASS] research
+
+[3] REPORT INVENTORY
+
+Name                                                   Length LastWriteTime
+----                                                   ------ -------------
+final_assessment_consistency_audit_20261123_084210.txt    813 23-11-2026 08:42:10
+final_review_package_audit_20261123_083644.txt           7925 23-11-2026 08:36:45
+module3_completion_report.md                             1670 23-11-2026 01:33:37
+module2_completion_report.md                             1050 23-11-2026 01:29:11
+format_pillar_reconciliation.md                         16011 22-11-2026 11:35:29
+batch_integration_report.md                             23606 22-11-2026 10:08:35
+batch_integration_reconciliation.md                     21062 22-11-2026 09:34:53
+final_30_assets_audit.csv                                7222 22-11-2026 09:24:03
+final_30_assets_audit.md                                32825 22-11-2026 09:23:34
+all_30_assets_audit.md                                  26879 22-11-2026 08:32:03
+all_30_assets_audit.csv                                  9141 22-11-2026 08:31:11
+workbook_integration_report.md                           5225 22-11-2026 01:29:59
+
+
+
+[4] CONTENT PRODUCTION STRUCTURE
+
+FullName
+--------
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\render_audit
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\visuals
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\render_audit\IB002
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\render_audit\IB004
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB002
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB004
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB007
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB002\render_audit
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB002\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB002\render_audit\segments
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB002\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB002\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB004\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB004\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB004\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB007\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB007\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB007\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\visuals\IB001
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\visuals\IB003
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\visuals\IB005
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\visuals\IB006
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\visuals\IB008
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\visuals\IB009
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\visuals\IB010
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\visuals
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\visuals\IB001
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\visuals\IB003
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\visuals\IB005
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\visuals\IB006
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\visuals\IB008
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\visuals\IB009
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\visuals\IB010
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\carousels
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\content
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\editable_sources
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\exports
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\graphics
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\carousels\IB016
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\carousels\IB017
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\carousels\IB018
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\graphics\IB019
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\graphics\IB020
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB011
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB012
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB013
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB014
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB015
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB011\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB011\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB011\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB012\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB012\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB012\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB013\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB013\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB013\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB014\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB014\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB014\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB015\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB015\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB015\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\content
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\editable_sources
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB021
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB022
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB023
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB024
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB025
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB026
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB027
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB028
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB029
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB030
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB021\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB021\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB021\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB021\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB022\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB022\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB022\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB022\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB023\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB023\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB023\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB023\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB024\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB024\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB024\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB024\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB025\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB025\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB025\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB025\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB026\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB026\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB026\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB026\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB027\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB027\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB027\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB027\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB028\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB028\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB028\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB028\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB029\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB029\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB029\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB029\visual_assets\source
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB030\visual_assets
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB030\visual_assets\final
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB030\visual_assets\preview
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB030\visual_assets\source
+
+
+
+[5] BATCH INVENTORY
+
+----------------------------------------
+content\production\batch_1_linkedin
+----------------------------------------
+Total files: 188
+
+File types:
+
+Name                              Count
+----                              -----
+.csv                                  5
+.backup                               2
+.md                                  30
+.png                                 59
+.srt                                  3
+.txt                                  6
+.before_spacing_fix                   2
+.cleanup_backup                       5
+.scene5_backup                        1
+.csv_cleanup_backup2                  1
+.rebuild_backup                       1
+.mp4                                  3
+.backup_20261122_210115               1
+.before_render_20261122_212013        1
+.pre_final_render_20261122_212139     1
+.pre_final_render_20261122_212204     1
+.json                                 3
+.before_final_spacing_fix             1
+.svg                                 59
+.before_headline_fix                  1
+.before_overlap_fix                   1
+.before_visual_addition               1
+
+
+
+Video files:
+Video count: 3
+
+Name            Length LastWriteTime
+----            ------ -------------
+IB002_final.mp4 610106 21-11-2026 18:48:14
+IB004_final.mp4 536157 21-11-2026 18:48:26
+IB007_final.mp4 492778 21-11-2026 18:48:40
+
+
+
+Documentation files:
+
+Name                Length
+----                ------
+batch_1_content.csv  11021
+IB001.md              3400
+IB002.md              3765
+IB003.md              2595
+IB004.md              3755
+IB005.md              2756
+IB006.md              2557
+IB007.md              3552
+IB008.md              2641
+IB009.md              2389
+IB010.md              2451
+README.md             2292
+captions.txt           608
+README.md              353
+script.md             1514
+storyboard.csv        1126
+voiceover.txt          624
+project_spec.json     2956
+captions.txt           550
+README.md              376
+script.md             1445
+storyboard.csv        1033
+voiceover.txt          586
+project_spec.json     1864
+captions.txt           527
+README.md              357
+script.md             1388
+storyboard.csv         931
+voiceover.txt          569
+project_spec.json     1765
+design_system.md      4760
+batch_1_content.csv  11021
+IB001.md              3400
+IB002.md              3765
+IB003.md              2595
+IB004.md              3755
+IB005.md              2756
+IB006.md              2557
+IB007.md              3552
+IB008.md              2641
+IB009.md              2389
+IB010.md              2451
+README.md             2292
+design_system.md      4760
+
+
+
+----------------------------------------
+content\production\batch_2
+----------------------------------------
+[MISSING] Batch folder
+
+----------------------------------------
+content\production\batch_3
+----------------------------------------
+[MISSING] Batch folder
+
+[6] ALL PRODUCTION VIDEOS
+Total production videos: 33
+
+FullName                                                                                                                           Length LastWrit
+                                                                                                                                          eTime
+--------                                                                                                                           ------ --------
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB002\visual_assets\final\IB002_final.mp4  610106 21-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB004\visual_assets\final\IB004_final.mp4  536157 21-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\videos\IB007\visual_assets\final\IB007_final.mp4  492778 21-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\exports\IB011_final.mp4                          268899 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\exports\IB012_final.mp4                          312058 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\exports\IB013_final.mp4                          336757 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\exports\IB014_final.mp4                          364969 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\exports\IB015_final.mp4                          375697 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB011\visual_assets\final\IB011_final.mp4 268899 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB012\visual_assets\final\IB012_final.mp4 312058 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB013\visual_assets\final\IB013_final.mp4 336757 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB014\visual_assets\final\IB014_final.mp4 364969 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_2_instagram\videos\IB015\visual_assets\final\IB015_final.mp4 375697 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB021.mp4                           260929 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB022.mp4                           289253 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB023.mp4                           289983 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB024.mp4                           297512 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB025.mp4                           291217 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB026.mp4                           294583 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB027.mp4                           302188 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB028.mp4                           296852 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB029.mp4                           306273 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\exports\IB030.mp4                           292819 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB021\visual_assets\final\IB021.mp4  260929 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB022\visual_assets\final\IB022.mp4  289253 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB023\visual_assets\final\IB023.mp4  289983 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB024\visual_assets\final\IB024.mp4  297512 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB025\visual_assets\final\IB025.mp4  291217 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB026\visual_assets\final\IB026.mp4  294583 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB027\visual_assets\final\IB027.mp4  302188 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB028\visual_assets\final\IB028.mp4  296852 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB029\visual_assets\final\IB029.mp4  306273 22-11...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_3_youtube_shorts\videos\IB030\visual_assets\final\IB030.mp4  292819 22-11...
+
+
+
+[7] ASSET ID INVENTORY
+Unique asset IDs found in video filenames:
+Count: 18
+IB002
+IB004
+IB007
+IB011
+IB012
+IB013
+IB014
+IB015
+IB021
+IB022
+IB023
+IB024
+IB025
+IB026
+IB027
+IB028
+IB029
+IB030
+
+[8] ENGINE DEMO
+
+Folder: C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo
+
+FullName                                                                                   Length
+--------                                                                                   ------
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\calendar.csv               10665
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\engine.log                   257
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\engine_demo_config.json     5238
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\engine_state.json          20704
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-001_draft.md   1276
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-002_draft.md   1151
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-003_draft.md   1300
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-004_draft.md   1240
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-005_draft.md   1136
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-006_draft.md   1202
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-007_draft.md   1170
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-008_draft.md   1238
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-009_draft.md   1202
+C:\Users\chpar\Documents\IncuBrix_Assessment\outputs\engine_demo\assets\ASSET-010_draft.md   1291
+
+
+
+Folder: C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo
+
+FullName                                                                                                   Length
+--------                                                                                                   ------
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\calendar.csv               10665
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\engine.log                   257
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\engine_demo_config.json     5238
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\engine_state.json          20704
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-001_draft.md   1276
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-002_draft.md   1151
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-003_draft.md   1300
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-004_draft.md   1240
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-005_draft.md   1136
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-006_draft.md   1202
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-007_draft.md   1170
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-008_draft.md   1238
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-009_draft.md   1202
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\evidence\engine_demo\assets\ASSET-010_draft.md   1291
+
+
+
+[9] REVIEW PACKAGE
+
+Name                                      Mode   Length  LastWriteTime
+----                                      ----   ------  -------------
+audience_test                             d-----         22-11-2026 19:38:00
+evidence                                  d-----         22-11-2026 12:19:38
+video_visual_review                       d-----         23-11-2026 01:54:08
+IncuBrix_Official_Workbook_POPULATED.xlsx -a---- 38124   22-11-2026 00:59:48
+populate_workbook.py                      -a---- 33029   22-11-2026 00:59:39
+README.md                                 -a---- 3263    23-11-2026 08:39:33
+video_visual_contact_sheets.zip           -a---- 3124844 23-11-2026 01:59:08
+workbook_integration_report.md            -a---- 2596    22-11-2026 00:59:48
+
+
+
+[10] WORKBOOK INVENTORY
+
+FullName                                                                                                                         Length LastWriteT
+                                                                                                                                        ime
+--------                                                                                                                         ------ ----------
+C:\Users\chpar\Documents\IncuBrix_Assessment\assessment\IncuBrix_Official_Workbook.xlsx                                           31872 18-11-2...
+C:\Users\chpar\Documents\IncuBrix_Assessment\assessment\IncuBrix_Official_Workbook_BACKUP.xlsx                                    31872 18-11-2...
+C:\Users\chpar\Documents\IncuBrix_Assessment\assessment\IncuBrix_Official_Workbook_POPULATED.xlsx                                 41455 22-11-2...
+C:\Users\chpar\Documents\IncuBrix_Assessment\assessment\IncuBrix_Official_Workbook_POPULATED_PRE_BATCH_INTEGRATION_20261122.xlsx  38566 22-11-2...
+C:\Users\chpar\Documents\IncuBrix_Assessment\review_package\IncuBrix_Official_Workbook_POPULATED.xlsx                             38124 22-11-2...
+
+
+
+[11] AUDIENCE TESTING STATUS
+
+Name                         Length LastWriteTime
+----                         ------ -------------
+audience_test_protocol.md     12715 22-11-2026 19:37:01
+participant_responses.csv       407 22-11-2026 19:37:38
+results_analysis_template.md   6883 22-11-2026 19:38:00
+survey_questions.md            7502 22-11-2026 19:37:29
+
+
+
+Response count: 0
+[STATUS] No responses recorded yet.
+
+[12] SOURCE CODE AND TEST INVENTORY
+
+Source files:
+
+FullName                                                                                     Length
+--------                                                                                     ------
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\config_loader.py                              3177
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\engine.py                                    30332
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\models.py                                     4049
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\quality_checker.py                            6199
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\quality_checker.py.validator_backup           6169
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\state_store.py                                6765
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__init__.py                                     48
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\config_loader.cpython-311.pyc     5908
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\config_loader.cpython-315.pyc     5481
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\engine.cpython-311.pyc           39321
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\engine.cpython-315.pyc           38395
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\models.cpython-311.pyc            5559
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\models.cpython-315.pyc            5472
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\quality_checker.cpython-311.pyc   7108
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\quality_checker.cpython-315.pyc   7866
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\state_store.cpython-311.pyc      12775
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\state_store.cpython-315.pyc      14446
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\__init__.cpython-311.pyc           224
+C:\Users\chpar\Documents\IncuBrix_Assessment\src\__pycache__\__init__.cpython-315.pyc           216
+
+
+
+Test files:
+
+FullName                                                                                   Length
+--------                                                                                   ------
+C:\Users\chpar\Documents\IncuBrix_Assessment\tests\test_engine.py                           21612
+C:\Users\chpar\Documents\IncuBrix_Assessment\tests\__init__.py                                 58
+C:\Users\chpar\Documents\IncuBrix_Assessment\tests\__pycache__\test_engine.cpython-311.pyc  32659
+C:\Users\chpar\Documents\IncuBrix_Assessment\tests\__pycache__\test_engine.cpython-315.pyc  37419
+C:\Users\chpar\Documents\IncuBrix_Assessment\tests\__pycache__\__init__.cpython-315.pyc       183
+
+
+
+[13] GIT STATUS
+
+
+
+[14] PLACEHOLDER AND TODO SEARCH
+
+Searching: docs
+
+Searching: reports
+
+
+Searching: review_package
+
+Searching: content
+
+Searching: scripts
+
+Searching: src
+
+[15] LARGE FILE CHECK
+Path                                                                                                                              LineNumber Line
+----                                                                                                                              ---------- ----
+C:\Users\chpar\Documents\IncuBrix_Assessment\reports\all_30_assets_audit.csv                                                               3 IB...
+C:\Users\chpar\Documents\IncuBrix_Assessment\reports\batch_integration_report.md                                                         163 - ...
+C:\Users\chpar\Documents\IncuBrix_Assessment\reports\final_30_assets_audit.md                                                             66 - ...
+C:\Users\chpar\Documents\IncuBrix_Assessment\reports\final_30_assets_audit.md                                                             75 No...
+C:\Users\chpar\Documents\IncuBrix_Assessment\reports\final_assessment_consistency_audit_20261123_084210.txt                              525 [1...
+C:\Users\chpar\Documents\IncuBrix_Assessment\reports\format_pillar_reconciliation.md                                                      98 3....
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\IB002.md                                                 31 13...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\IB004.md                                                 25   ...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\README.md                                                30 - ...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\IB002.md          31 13...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\IB004.md          25   ...
+C:\Users\chpar\Documents\IncuBrix_Assessment\content\production\batch_1_linkedin\_backup_before_flatten_20261123_080136\README.md         30 - ...
+
+
+
+FullName                                                                                      SizeGB
+--------                                                                                      ------
+C:\Users\chpar\Documents\IncuBrix_Assessment\system_audit\assessment_keyword_search.csv         43.3
+C:\Users\chpar\Documents\IncuBrix_Assessment\system_audit\assessment_keyword_search_retry.csv  21.79
+
+
+
+====================================================
+FINAL ASSESSMENT AUDIT COMPLETE
+====================================================
+
+Audit report:
+C:\Users\chpar\Documents\IncuBrix_Assessment\reports\final_assessment_consistency_audit_20261123_084210.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261123084211
+**********************

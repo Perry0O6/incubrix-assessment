@@ -1,0 +1,3 @@
+[00:00:00 - 00:00:10] How do you keep vertical Shorts readable when most viewers watch on small phone screens?
+[00:00:10 - 00:00:22] Leave clean safe margins so key text and captions stay legible without crowding the frame.
+[00:00:22 - 00:00:32] Bookmark this layout tip for your next vertical Short export.
